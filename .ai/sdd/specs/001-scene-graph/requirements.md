@@ -37,7 +37,7 @@ Esta spec define a estrutura de dados que representa um documento gráfico híbr
 | 2    | iPadOS, Android tablets | R4 |
 | 3    | Smartphones, Web | R4 |
 
-Documento de referência: **R-A** (4096×4096, 30 camadas RGBA8), **R-B** (8192×8192, 10 camadas RGBA8).
+Documento de referência: **R-A** (4096×4096, 30 camadas) e **R-B** (8192×8192, 10 camadas), com tiles armazenados em 16 bits por canal (DEC-018).
 
 ## 5. User Stories
 
@@ -82,15 +82,15 @@ QUANDO um nó for movido para dentro de um de seus descendentes, O SISTEMA DEVE 
 
 ### FR-004 (Must) [BEH]
 **Cobre:** RF-02.2, RF-02.3
-Cada Document DEVE declarar: `width`, `height` (pixels), `dpi`, `color_profile` (ICC embutido ou referência), `bit_depth` (8 ou 16), `blend_space` (perceptual ou linear).
+Cada Document DEVE declarar: `width`, `height` (pixels), `dpi`, `color_profile` (ICC embutido ou referência), `bit_depth` (8 ou 16, profundidade nominal de exibição e exportação; os pixels são guardados em 16 bits, ver FR-005), `blend_space` (perceptual ou linear).
 
 ### FR-005 (Must) [BEH]
 **Cobre:** RF-03.10, RNF-01.6
-RasterLayer DEVE referenciar tiles por coordenada (col, row) e hash de conteúdo. Tiles são 256×256 pixels, RGBA, alfa pré-multiplicado. O tamanho 256×256 é hipótese de engenharia; só pode mudar antes da aprovação do formato `.rbsc` v1.0.0 (spikes (a) e (c)) e, depois dela, apenas com novo `schema_version` maior e migração.
+RasterLayer DEVE referenciar tiles por coordenada (col, row) e hash de conteúdo. Tiles são 256×256 pixels, RGBA, alfa pré-multiplicado, com 16 bits por canal em todas as plataformas (DEC-018, SPEC-015 D-003). O tamanho 256×256 é hipótese de engenharia; só pode mudar antes da aprovação do formato `.rbsc` v1.0.0 (spikes (a) e (c)) e, depois dela, apenas com novo `schema_version` maior e migração.
 
 ### FR-006 (Must) [BEH]
 **Cobre:** RF-04.1, RF-04.5
-VectorLayer DEVE conter uma lista ordenada de objetos vetoriais. Cada objeto vetorial DEVE possuir: `shape` (path, rect, ellipse, polygon), `fill`, `stroke`, `transform`.
+VectorLayer DEVE conter uma lista ordenada de objetos vetoriais. Cada objeto vetorial DEVE possuir: `shape` (path, rect, ellipse, polygon e, após a Change Request aprovada na DEC-018 e na SPEC-011, text), `fill`, `stroke`, `transform`.
 
 ### FR-007 (Must) [BEH]
 **Cobre:** RF-03.8, RF-05.5

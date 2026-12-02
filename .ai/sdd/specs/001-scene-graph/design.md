@@ -87,8 +87,8 @@ struct TileRef {
 }
 ```
 
-- Tiles 256×256 px, RGBA, alfa pré-multiplicado.
-- 8 bits: 256 KiB/tile. 16 bits: 512 KiB/tile.
+- Tiles 256×256 px, RGBA, alfa pré-multiplicado, 16 bits por canal (DEC-018).
+- 16 bits por canal: 512 KiB/tile em todas as plataformas (decisão DEC-018; a variante de 8 bits não é armazenada).
 - Tiles são imutáveis e content-addressable. Edição gera novo tile com novo hash.
 - Tile store: `HashMap<TileHash, TileData>` em memória, tabela `tiles` no SQLite.
 
