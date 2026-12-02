@@ -12,8 +12,8 @@ Fonte: `docs/requirements/spec-catalog.csv` e arquivos `.status`. Este índice �
 | [SPEC-004](specs/004-rabisco-render/requirements.md) | Render de camadas raster e vetor no mesmo canvas | R1 | 1 | anchored | escrita | requirements:draft |
 | [SPEC-005](specs/005-brush-painting/requirements.md) | Pincéis e pintura raster | R1 | 2 | anchored | escrita | requirements:draft |
 | [SPEC-006](specs/006-raster-tiles-memory/requirements.md) | Tiles e orçamento de memória | R1 | 2 | anchored | escrita | requirements:draft |
-| SPEC-007 | Seleção e transformação de regiões | R1 | 2 | spec-first | planejada | não iniciada |
-| SPEC-008 | Máscaras raster, transparência e máscaras de grupo | R1 | 2 | spec-first | planejada | não iniciada |
+| [SPEC-007](specs/007-raster-selection/requirements.md) | Seleção e transformação de regiões | R1 | 2 | spec-first | escrita | requirements:draft |
+| [SPEC-008](specs/008-raster-masks-alpha/requirements.md) | Máscaras raster, transparência e máscaras de grupo | R1 | 2 | spec-first | escrita | requirements:draft |
 | SPEC-009 | Paths, Bézier, preenchimentos e transformação | R1 | 3 | spec-first | planejada | não iniciada |
 | SPEC-010 | Formas, contornos e operações booleanas | R1 | 3 | spec-first | planejada | não iniciada |
 | SPEC-011 | Texto vetorial editável | R1 | 3 | spec-first | planejada | não iniciada |
@@ -22,7 +22,7 @@ Fonte: `docs/requirements/spec-catalog.csv` e arquivos `.status`. Este índice �
 | SPEC-014 | Filtros e ajustes básicos | R1 | 4 | spec-first | planejada | não iniciada |
 | [SPEC-015](specs/015-color-pipeline/requirements.md) | Pipeline de cor e perfis | R1 | 1 | anchored | escrita | requirements:draft |
 | SPEC-016 | Interface desktop | R1 | 4 | spec-first | planejada | não iniciada |
-| SPEC-017 | Mistura de cores básica | R1 | 2 | spec-first | planejada | não iniciada |
+| [SPEC-017](specs/017-color-mixing/requirements.md) | Mistura de cores básica | R1 | 2 | spec-first | escrita | requirements:draft |
 | SPEC-018 | Identidade e autenticação | R2 | 5 | anchored | planejada | não iniciada |
 | SPEC-019 | Documentos, biblioteca, versões, quotas e backup na nuvem | R2 | 5 | anchored | planejada | não iniciada |
 | SPEC-020 | Upload e download por URLs pré-assinadas | R2 | 5 | anchored | planejada | não iniciada |

@@ -7,14 +7,14 @@ Gerado a partir de `requirements-catalog.csv`, `spec-catalog.csv` e das specs es
 ## Resumo
 
 - Requisitos catalogados: **132** (81 RF + 51 RNF)
-- Specs no plano: **37**; escritas: **7**; planejadas: **30**
-- Requisitos com cobertura em spec escrita: **45** de 132
+- Specs no plano: **37**; escritas: **10**; planejadas: **27**
+- Requisitos com cobertura em spec escrita: **47** de 132
 
 ## Por release
 
 | Release | Requisitos | Cobertos por spec escrita | Specs no plano | Specs escritas |
 |---|---|---|---|---|
-| R1 | 78 | 44 | 17 | 7 |
+| R1 | 78 | 46 | 17 | 10 |
 | R2 | 32 | 1 | 5 | 0 |
 | R3 | 10 | 0 | 3 | 0 |
 | R4 | 10 | 0 | 5 | 0 |
@@ -30,8 +30,8 @@ Gerado a partir de `requirements-catalog.csv`, `spec-catalog.csv` e das specs es
 | SPEC-004 | Render de camadas raster e vetor no mesmo canvas | 1 | R1 | anchored | escrita | requirements:draft | 11 | 14 | 51 |
 | SPEC-005 | Pincéis e pintura raster | 2 | R1 | anchored | escrita | requirements:draft | 12 | 9 | 28 |
 | SPEC-006 | Tiles e orçamento de memória | 2 | R1 | anchored | escrita | requirements:draft | 10 | 12 | 40 |
-| SPEC-007 | Seleção e transformação de regiões | 2 | R1 | spec-first | planejada | - | - | - | - |
-| SPEC-008 | Máscaras raster, transparência e máscaras de grupo | 2 | R1 | spec-first | planejada | - | - | - | - |
+| SPEC-007 | Seleção e transformação de regiões | 2 | R1 | spec-first | escrita | requirements:draft | 7 | 9 | 30 |
+| SPEC-008 | Máscaras raster, transparência e máscaras de grupo | 2 | R1 | spec-first | escrita | requirements:draft | 7 | 7 | 23 |
 | SPEC-009 | Paths, Bézier, preenchimentos e transformação | 3 | R1 | spec-first | planejada | - | - | - | - |
 | SPEC-010 | Formas, contornos e operações booleanas | 3 | R1 | spec-first | planejada | - | - | - | - |
 | SPEC-011 | Texto vetorial editável | 3 | R1 | spec-first | planejada | - | - | - | - |
@@ -40,7 +40,7 @@ Gerado a partir de `requirements-catalog.csv`, `spec-catalog.csv` e das specs es
 | SPEC-014 | Filtros e ajustes básicos | 4 | R1 | spec-first | planejada | - | - | - | - |
 | SPEC-015 | Pipeline de cor e perfis | 1 | R1 | anchored | escrita | requirements:draft | 9 | 9 | 31 |
 | SPEC-016 | Interface desktop | 4 | R1 | spec-first | planejada | - | - | - | - |
-| SPEC-017 | Mistura de cores básica | 2 | R1 | spec-first | planejada | - | - | - | - |
+| SPEC-017 | Mistura de cores básica | 2 | R1 | spec-first | escrita | requirements:draft | 4 | 5 | 16 |
 | SPEC-018 | Identidade e autenticação | 5 | R2 | anchored | planejada | - | - | - | - |
 | SPEC-019 | Documentos, biblioteca, versões, quotas e backup na nuvem | 5 | R2 | anchored | planejada | - | - | - | - |
 | SPEC-020 | Upload e download por URLs pré-assinadas | 5 | R2 | anchored | planejada | - | - | - | - |
@@ -66,7 +66,6 @@ Gerado a partir de `requirements-catalog.csv`, `spec-catalog.csv` e das specs es
 
 | Requisito | Spec dona | Descrição |
 |---|---|---|
-| RF-03.7 | SPEC-007 | Seleção e transformação de regiões |
 | RF-04.2 | SPEC-009 | Ferramenta Pen com curvas Bézier |
 | RF-04.3 | SPEC-010 | Formas geométricas |
 | RF-04.4 | SPEC-009 | Edição de pontos de controle |

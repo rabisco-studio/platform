@@ -12,8 +12,8 @@ Roteador das 37 specs do plano: **uma linha por spec** e os links para os docume
 | SPEC-004 | Render de camadas raster e vetor no mesmo canvas: contexto de GPU, composição e modos de mesclagem | [requirements](004-rabisco-render/requirements.md) · [design](004-rabisco-render/design.md) · [tasks](004-rabisco-render/tasks.md) |
 | SPEC-005 | Pipeline de pintura raster: da entrada de caneta ou mouse ao commit dos tiles no log de operações (pincel, stamping na GPU, predição de traço) | [requirements](005-brush-painting/requirements.md) · [design](005-brush-painting/design.md) · [tasks](005-brush-painting/tasks.md) |
 | SPEC-006 | Tiles e orçamento de memória das camadas raster | [requirements](006-raster-tiles-memory/requirements.md) · [design](006-raster-tiles-memory/design.md) · [tasks](006-raster-tiles-memory/tasks.md) |
-| SPEC-007 | Seleção e transformação de regiões | — |
-| SPEC-008 | Máscaras raster, transparência e máscaras de grupo | — |
+| SPEC-007 | Seleção e transformação de regiões | [requirements](007-raster-selection/requirements.md) · [design](007-raster-selection/design.md) · [tasks](007-raster-selection/tasks.md) |
+| SPEC-008 | Máscaras raster, transparência e máscaras de grupo | [requirements](008-raster-masks-alpha/requirements.md) · [design](008-raster-masks-alpha/design.md) · [tasks](008-raster-masks-alpha/tasks.md) |
 | SPEC-009 | Paths vetoriais: Bézier, preenchimentos e transformação | — |
 | SPEC-010 | Formas geométricas, contornos e operações booleanas | — |
 | SPEC-011 | Texto vetorial editável | — |
@@ -22,7 +22,7 @@ Roteador das 37 specs do plano: **uma linha por spec** e os links para os docume
 | SPEC-014 | Filtros e ajustes básicos | — |
 | SPEC-015 | Pipeline de cor e perfis (ADR-013) | [requirements](015-color-pipeline/requirements.md) · [design](015-color-pipeline/design.md) · [tasks](015-color-pipeline/tasks.md) |
 | SPEC-016 | Interface desktop em Flutter: painéis, atalhos, temas, tutoriais e biblioteca local | — |
-| SPEC-017 | Mistura de cores básica (smudge) | — |
+| SPEC-017 | Mistura de cores básica (smudge) | [requirements](017-color-mixing/requirements.md) · [design](017-color-mixing/design.md) · [tasks](017-color-mixing/tasks.md) |
 | SPEC-018 | Identidade e autenticação de usuários | — |
 | SPEC-019 | Documentos, biblioteca, versões, quotas e backup na nuvem | — |
 | SPEC-020 | Upload e download de arquivos por URLs pré-assinadas | — |
