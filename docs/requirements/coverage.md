@@ -7,14 +7,14 @@ Gerado a partir de `requirements-catalog.csv`, `spec-catalog.csv` e das specs es
 ## Resumo
 
 - Requisitos catalogados: **132** (81 RF + 51 RNF)
-- Specs no plano: **37**; escritas: **13**; planejadas: **24**
-- Requisitos com cobertura em spec escrita: **54** de 132
+- Specs no plano: **37**; escritas: **17**; planejadas: **20**
+- Requisitos com cobertura em spec escrita: **74** de 132
 
 ## Por release
 
 | Release | Requisitos | Cobertos por spec escrita | Specs no plano | Specs escritas |
 |---|---|---|---|---|
-| R1 | 78 | 53 | 17 | 13 |
+| R1 | 78 | 73 | 17 | 17 |
 | R2 | 32 | 1 | 5 | 0 |
 | R3 | 10 | 0 | 3 | 0 |
 | R4 | 10 | 0 | 5 | 0 |
@@ -35,11 +35,11 @@ Gerado a partir de `requirements-catalog.csv`, `spec-catalog.csv` e das specs es
 | SPEC-009 | Paths, Bézier, preenchimentos e transformação | 3 | R1 | spec-first | escrita | requirements:draft | 7 | 8 | 28 |
 | SPEC-010 | Formas, contornos e operações booleanas | 3 | R1 | spec-first | escrita | requirements:draft | 6 | 6 | 20 |
 | SPEC-011 | Texto vetorial editável | 3 | R1 | spec-first | escrita | requirements:draft | 6 | 7 | 24 |
-| SPEC-012 | Composição híbrida: grupos, ordem, pranchetas, não destrutivo, vetor para raster | 4 | R1 | anchored | planejada | - | - | - | - |
-| SPEC-013 | Importação e exportação | 4 | R1 | anchored | planejada | - | - | - | - |
-| SPEC-014 | Filtros e ajustes básicos | 4 | R1 | spec-first | planejada | - | - | - | - |
+| SPEC-012 | Composição híbrida: grupos, ordem, pranchetas, não destrutivo, vetor para raster | 4 | R1 | anchored | escrita | requirements:draft | 8 | 9 | 32 |
+| SPEC-013 | Importação e exportação | 4 | R1 | anchored | escrita | requirements:draft | 8 | 9 | 34 |
+| SPEC-014 | Filtros e ajustes básicos | 4 | R1 | spec-first | escrita | requirements:draft | 5 | 5 | 18 |
 | SPEC-015 | Pipeline de cor e perfis | 1 | R1 | anchored | escrita | requirements:draft | 9 | 9 | 31 |
-| SPEC-016 | Interface desktop | 4 | R1 | spec-first | planejada | - | - | - | - |
+| SPEC-016 | Interface desktop | 4 | R1 | spec-first | escrita | requirements:draft | 9 | 10 | 35 |
 | SPEC-017 | Mistura de cores básica | 2 | R1 | spec-first | escrita | requirements:draft | 4 | 5 | 16 |
 | SPEC-018 | Identidade e autenticação | 5 | R2 | anchored | planejada | - | - | - | - |
 | SPEC-019 | Documentos, biblioteca, versões, quotas e backup na nuvem | 5 | R2 | anchored | planejada | - | - | - | - |
@@ -66,16 +66,5 @@ Gerado a partir de `requirements-catalog.csv`, `spec-catalog.csv` e das specs es
 
 | Requisito | Spec dona | Descrição |
 |---|---|---|
-| RF-05.8 | SPEC-012 | Múltiplas pranchetas |
-| RF-07.1 | SPEC-013 | Exportar PNG, JPEG e WebP (TIFF no R5) |
-| RF-07.2 | SPEC-013 | Exportar SVG (PDF como Should; ORA como Should) |
-| RF-07.5 | SPEC-013 | Configurações de resolução e qualidade |
-| RF-07.6 | SPEC-013 | Exportação de elementos individuais e pranchetas |
-| RF-10.1 | SPEC-016 | Interface adaptável ao dispositivo |
-| RF-10.3 | SPEC-016 | Atalhos de teclado |
 | RNF-02.3 | SPEC-002 | Não depender da nuvem para abrir documentos locais |
-| RNF-03.1 | SPEC-016 | Versões para Windows, macOS e Linux |
-| RNF-03.5 | SPEC-016 | Adaptar a interface às características de cada dispositivo |
 | RNF-03.6 | SPEC-005 | Suportar mouse, touchscreen e canetas digitais |
-| RNF-06.1 | SPEC-016 | Adaptar a interface a diferentes tamanhos de tela |
-| RNF-06.3 | SPEC-016 | Navegação por teclado |

@@ -10,11 +10,11 @@ spec_id,slug,titulo,area,fase,release,rigor,estado
 009,vector-paths,"Paths, Bézier, preenchimentos e transformação",core,3,R1,spec-first,escrita
 010,vector-shapes,"Formas, contornos e operações booleanas",core,3,R1,spec-first,escrita
 011,vector-text,Texto vetorial editável,core,3,R1,spec-first,escrita
-012,rabisco-composition,"Composição híbrida: grupos, ordem, pranchetas, não destrutivo, vetor para raster",core,4,R1,anchored,planejada
-013,import-export,"Importação e exportação (PNG, JPEG, WebP, ORA, SVG, PDF)",core,4,R1,anchored,planejada
-014,basic-filters,Filtros e ajustes básicos,core,4,R1,spec-first,planejada
+012,rabisco-composition,"Composição híbrida: grupos, ordem, pranchetas, não destrutivo, vetor para raster",core,4,R1,anchored,escrita
+013,import-export,"Importação e exportação (PNG, JPEG, WebP, ORA, SVG, PDF)",core,4,R1,anchored,escrita
+014,basic-filters,Filtros e ajustes básicos,core,4,R1,spec-first,escrita
 015,color-pipeline,Pipeline de cor e perfis (ADR-013),core,1,R1,anchored,escrita
-016,desktop-ui,"Interface desktop (Flutter): painéis, atalhos, temas, tutoriais, biblioteca local",clients,4,R1,spec-first,planejada
+016,desktop-ui,"Interface desktop (Flutter): painéis, atalhos, temas, tutoriais, biblioteca local",clients,4,R1,spec-first,escrita
 017,color-mixing,Mistura de cores básica (smudge),core,2,R1,spec-first,escrita
 018,identity,Identidade e autenticação,backend,5,R2,anchored,planejada
 019,documents-versions,"Documentos, biblioteca, versões, quotas e backup na nuvem",backend,5,R2,anchored,planejada

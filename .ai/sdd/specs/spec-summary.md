@@ -17,11 +17,11 @@ Roteador das 37 specs do plano: **uma linha por spec** e os links para os docume
 | SPEC-009 | Paths vetoriais: Bézier, preenchimentos e transformação | [requirements](009-vector-paths/requirements.md) · [design](009-vector-paths/design.md) · [tasks](009-vector-paths/tasks.md) |
 | SPEC-010 | Formas geométricas, contornos e operações booleanas | [requirements](010-vector-shapes/requirements.md) · [design](010-vector-shapes/design.md) · [tasks](010-vector-shapes/tasks.md) |
 | SPEC-011 | Texto vetorial editável | [requirements](011-vector-text/requirements.md) · [design](011-vector-text/design.md) · [tasks](011-vector-text/tasks.md) |
-| SPEC-012 | Composição híbrida: grupos, ordem, pranchetas, edição não destrutiva e conversão de vetor para raster | — |
-| SPEC-013 | Importação e exportação de PNG, JPEG, WebP, ORA, SVG e PDF | — |
-| SPEC-014 | Filtros e ajustes básicos | — |
+| SPEC-012 | Composição híbrida: grupos, ordem, pranchetas, edição não destrutiva e conversão de vetor para raster | [requirements](012-rabisco-composition/requirements.md) · [design](012-rabisco-composition/design.md) · [tasks](012-rabisco-composition/tasks.md) |
+| SPEC-013 | Importação e exportação de PNG, JPEG, WebP, ORA, SVG e PDF | [requirements](013-import-export/requirements.md) · [design](013-import-export/design.md) · [tasks](013-import-export/tasks.md) |
+| SPEC-014 | Filtros e ajustes básicos | [requirements](014-basic-filters/requirements.md) · [design](014-basic-filters/design.md) · [tasks](014-basic-filters/tasks.md) |
 | SPEC-015 | Pipeline de cor e perfis (ADR-013) | [requirements](015-color-pipeline/requirements.md) · [design](015-color-pipeline/design.md) · [tasks](015-color-pipeline/tasks.md) |
-| SPEC-016 | Interface desktop em Flutter: painéis, atalhos, temas, tutoriais e biblioteca local | — |
+| SPEC-016 | Interface desktop em Flutter: painéis, atalhos, temas, tutoriais e biblioteca local | [requirements](016-desktop-ui/requirements.md) · [design](016-desktop-ui/design.md) · [tasks](016-desktop-ui/tasks.md) |
 | SPEC-017 | Mistura de cores básica (smudge) | [requirements](017-color-mixing/requirements.md) · [design](017-color-mixing/design.md) · [tasks](017-color-mixing/tasks.md) |
 | SPEC-018 | Identidade e autenticação de usuários | — |
 | SPEC-019 | Documentos, biblioteca, versões, quotas e backup na nuvem | — |

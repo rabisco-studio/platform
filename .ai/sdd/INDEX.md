@@ -17,11 +17,11 @@ Fonte: `docs/requirements/spec-catalog.csv` e arquivos `.status`. Este índice �
 | [SPEC-009](specs/009-vector-paths/requirements.md) | Paths, Bézier, preenchimentos e transformação | R1 | 3 | spec-first | escrita | requirements:draft |
 | [SPEC-010](specs/010-vector-shapes/requirements.md) | Formas, contornos e operações booleanas | R1 | 3 | spec-first | escrita | requirements:draft |
 | [SPEC-011](specs/011-vector-text/requirements.md) | Texto vetorial editável | R1 | 3 | spec-first | escrita | requirements:draft |
-| SPEC-012 | Composição híbrida: grupos, ordem, pranchetas, não destrutivo, vetor para raster | R1 | 4 | anchored | planejada | não iniciada |
-| SPEC-013 | Importação e exportação | R1 | 4 | anchored | planejada | não iniciada |
-| SPEC-014 | Filtros e ajustes básicos | R1 | 4 | spec-first | planejada | não iniciada |
+| [SPEC-012](specs/012-rabisco-composition/requirements.md) | Composição híbrida: grupos, ordem, pranchetas, não destrutivo, vetor para raster | R1 | 4 | anchored | escrita | requirements:draft |
+| [SPEC-013](specs/013-import-export/requirements.md) | Importação e exportação | R1 | 4 | anchored | escrita | requirements:draft |
+| [SPEC-014](specs/014-basic-filters/requirements.md) | Filtros e ajustes básicos | R1 | 4 | spec-first | escrita | requirements:draft |
 | [SPEC-015](specs/015-color-pipeline/requirements.md) | Pipeline de cor e perfis | R1 | 1 | anchored | escrita | requirements:draft |
-| SPEC-016 | Interface desktop | R1 | 4 | spec-first | planejada | não iniciada |
+| [SPEC-016](specs/016-desktop-ui/requirements.md) | Interface desktop | R1 | 4 | spec-first | escrita | requirements:draft |
 | [SPEC-017](specs/017-color-mixing/requirements.md) | Mistura de cores básica | R1 | 2 | spec-first | escrita | requirements:draft |
 | SPEC-018 | Identidade e autenticação | R2 | 5 | anchored | planejada | não iniciada |
 | SPEC-019 | Documentos, biblioteca, versões, quotas e backup na nuvem | R2 | 5 | anchored | planejada | não iniciada |
