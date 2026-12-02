@@ -31,9 +31,9 @@ Fonte: `docs/requirements/spec-catalog.csv` e arquivos `.status`. Este índice �
 | [SPEC-023](specs/023-sharing-permissions/requirements.md) | Compartilhamento e permissões | R3 | 6 | anchored | escrita | requirements:draft |
 | [SPEC-024](specs/024-realtime-collab/requirements.md) | Colaboração em tempo real | R3 | 6 | anchored | escrita | requirements:draft |
 | [SPEC-025](specs/025-comments/requirements.md) | Comentários e revisão | R3 | 6 | spec-first | escrita | requirements:draft |
-| SPEC-026 | iPadOS e Android; gestos multitouch | R4 | 7 | spec-first | planejada | não iniciada |
-| SPEC-027 | Cliente web | R4 | 7 | anchored | planejada | não iniciada |
-| SPEC-028 | Interface responsiva entre dispositivos | R4 | 7 | spec-first | planejada | não iniciada |
+| [SPEC-026](specs/026-mobile-clients/requirements.md) | iPadOS e Android; gestos multitouch | R4 | 7 | spec-first | escrita | requirements:draft |
+| [SPEC-027](specs/027-web-client/requirements.md) | Cliente web | R4 | 7 | anchored | escrita | requirements:draft |
+| [SPEC-028](specs/028-responsive-ui/requirements.md) | Interface responsiva entre dispositivos | R4 | 7 | spec-first | escrita | requirements:draft |
 | SPEC-029 | Plugins WASM | R5 | 8 | anchored | planejada | não iniciada |
 | SPEC-030 | Importação de PSD | R5 | 8 | anchored | planejada | não iniciada |
 | SPEC-031 | CMYK | R5 | 8 | anchored | planejada | não iniciada |
@@ -41,5 +41,5 @@ Fonte: `docs/requirements/spec-catalog.csv` e arquivos `.status`. Este índice �
 | SPEC-033 | Filtros avançados | R5 | 8 | spec-first | planejada | não iniciada |
 | SPEC-034 | Vetorização de raster | R5 | 8 | spec-first | planejada | não iniciada |
 | SPEC-035 | Tipografia avançada | R5 | 8 | spec-first | planejada | não iniciada |
-| SPEC-036 | Painéis personalizáveis | R4 | 7 | spec-first | planejada | não iniciada |
-| SPEC-037 | Acessibilidade e internacionalização | R4 | 7 | spec-first | planejada | não iniciada |
+| [SPEC-036](specs/036-custom-panels/requirements.md) | Painéis personalizáveis | R4 | 7 | spec-first | escrita | requirements:draft |
+| [SPEC-037](specs/037-a11y-i18n/requirements.md) | Acessibilidade e internacionalização | R4 | 7 | spec-first | escrita | requirements:draft |

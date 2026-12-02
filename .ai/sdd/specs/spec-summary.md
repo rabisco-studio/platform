@@ -31,9 +31,9 @@ Roteador das 37 specs do plano: **uma linha por spec** e os links para os docume
 | SPEC-023 | Compartilhamento de documentos e permissões | [requirements](023-sharing-permissions/requirements.md) · [design](023-sharing-permissions/design.md) · [tasks](023-sharing-permissions/tasks.md) |
 | SPEC-024 | Colaboração em tempo real (ADR-010) | [requirements](024-realtime-collab/requirements.md) · [design](024-realtime-collab/design.md) · [tasks](024-realtime-collab/tasks.md) |
 | SPEC-025 | Comentários e revisão | [requirements](025-comments/requirements.md) · [design](025-comments/design.md) · [tasks](025-comments/tasks.md) |
-| SPEC-026 | Clientes iPadOS e Android, com gestos multitouch | — |
-| SPEC-027 | Cliente web (ADR-004) | — |
-| SPEC-028 | Interface responsiva entre dispositivos | — |
+| SPEC-026 | Clientes iPadOS e Android, com gestos multitouch | [requirements](026-mobile-clients/requirements.md) · [design](026-mobile-clients/design.md) · [tasks](026-mobile-clients/tasks.md) |
+| SPEC-027 | Cliente web (ADR-004) | [requirements](027-web-client/requirements.md) · [design](027-web-client/design.md) · [tasks](027-web-client/tasks.md) |
+| SPEC-028 | Interface responsiva entre dispositivos | [requirements](028-responsive-ui/requirements.md) · [design](028-responsive-ui/design.md) · [tasks](028-responsive-ui/tasks.md) |
 | SPEC-029 | Plugins em WebAssembly com sandbox (ADR-012) | — |
 | SPEC-030 | Importação de PSD (ADR-016) | — |
 | SPEC-031 | Suporte a CMYK | — |
@@ -41,7 +41,7 @@ Roteador das 37 specs do plano: **uma linha por spec** e os links para os docume
 | SPEC-033 | Filtros avançados | — |
 | SPEC-034 | Vetorização de imagens raster | — |
 | SPEC-035 | Tipografia avançada | — |
-| SPEC-036 | Painéis personalizáveis | — |
-| SPEC-037 | Acessibilidade e internacionalização | — |
+| SPEC-036 | Painéis personalizáveis | [requirements](036-custom-panels/requirements.md) · [design](036-custom-panels/design.md) · [tasks](036-custom-panels/tasks.md) |
+| SPEC-037 | Acessibilidade e internacionalização | [requirements](037-a11y-i18n/requirements.md) · [design](037-a11y-i18n/design.md) · [tasks](037-a11y-i18n/tasks.md) |
 
 "—" na coluna Documentos significa que a spec ainda é **planejada**: não existe pasta. As linhas das specs planejadas descrevem só o que o título do catálogo diz; o escopo real nasce em cada `requirements.md`.

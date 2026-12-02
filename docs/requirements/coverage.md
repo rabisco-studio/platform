@@ -7,8 +7,8 @@ Gerado a partir de `requirements-catalog.csv`, `spec-catalog.csv` e das specs es
 ## Resumo
 
 - Requisitos catalogados: **132** (81 RF + 51 RNF)
-- Specs no plano: **37**; escritas: **25**; planejadas: **12**
-- Requisitos com cobertura em spec escrita: **115** de 132
+- Specs no plano: **37**; escritas: **30**; planejadas: **7**
+- Requisitos com cobertura em spec escrita: **125** de 132
 
 ## Por release
 
@@ -17,7 +17,7 @@ Gerado a partir de `requirements-catalog.csv`, `spec-catalog.csv` e das specs es
 | R1 | 78 | 73 | 17 | 17 |
 | R2 | 32 | 32 | 5 | 5 |
 | R3 | 10 | 10 | 3 | 3 |
-| R4 | 10 | 0 | 5 | 0 |
+| R4 | 10 | 10 | 5 | 5 |
 | R5 | 2 | 0 | 7 | 0 |
 
 ## Por spec
@@ -49,9 +49,9 @@ Gerado a partir de `requirements-catalog.csv`, `spec-catalog.csv` e das specs es
 | SPEC-023 | Compartilhamento e permissões | 6 | R3 | anchored | escrita | requirements:draft | 9 | 7 | 26 |
 | SPEC-024 | Colaboração em tempo real | 6 | R3 | anchored | escrita | requirements:draft | 8 | 8 | 29 |
 | SPEC-025 | Comentários e revisão | 6 | R3 | spec-first | escrita | requirements:draft | 5 | 4 | 13 |
-| SPEC-026 | iPadOS e Android; gestos multitouch | 7 | R4 | spec-first | planejada | - | - | - | - |
-| SPEC-027 | Cliente web | 7 | R4 | anchored | planejada | - | - | - | - |
-| SPEC-028 | Interface responsiva entre dispositivos | 7 | R4 | spec-first | planejada | - | - | - | - |
+| SPEC-026 | iPadOS e Android; gestos multitouch | 7 | R4 | spec-first | escrita | requirements:draft | 6 | 5 | 19 |
+| SPEC-027 | Cliente web | 7 | R4 | anchored | escrita | requirements:draft | 8 | 9 | 30 |
+| SPEC-028 | Interface responsiva entre dispositivos | 7 | R4 | spec-first | escrita | requirements:draft | 6 | 5 | 15 |
 | SPEC-029 | Plugins WASM | 8 | R5 | anchored | planejada | - | - | - | - |
 | SPEC-030 | Importação de PSD | 8 | R5 | anchored | planejada | - | - | - | - |
 | SPEC-031 | CMYK | 8 | R5 | anchored | planejada | - | - | - | - |
@@ -59,8 +59,8 @@ Gerado a partir de `requirements-catalog.csv`, `spec-catalog.csv` e das specs es
 | SPEC-033 | Filtros avançados | 8 | R5 | spec-first | planejada | - | - | - | - |
 | SPEC-034 | Vetorização de raster | 8 | R5 | spec-first | planejada | - | - | - | - |
 | SPEC-035 | Tipografia avançada | 8 | R5 | spec-first | planejada | - | - | - | - |
-| SPEC-036 | Painéis personalizáveis | 7 | R4 | spec-first | planejada | - | - | - | - |
-| SPEC-037 | Acessibilidade e internacionalização | 7 | R4 | spec-first | planejada | - | - | - | - |
+| SPEC-036 | Painéis personalizáveis | 7 | R4 | spec-first | escrita | requirements:draft | 4 | 4 | 13 |
+| SPEC-037 | Acessibilidade e internacionalização | 7 | R4 | spec-first | escrita | requirements:draft | 6 | 5 | 17 |
 
 ## Requisitos Must do R1 ainda sem spec escrita
 
