@@ -61,7 +61,7 @@ Mesmas de SPEC-001.
 
 ### FR-001 (Must) [BEH]
 **Cobre:** RF-06.2
-O SISTEMA DEVE representar toda alteração como uma operação com envelope: `op_id` (UUID v7), `author_id`, `device_id`, `hlc` (Hybrid Logical Clock), `base_seq` (sequência local), `schema_version`, `op_type`, `targets` (lista de node_ids), `payload`, `inverse`.
+O SISTEMA DEVE representar toda alteração como uma operação com envelope: `op_id` (UUID v7), `author_id`, `device_id`, `hlc` (Hybrid Logical Clock), `base_seq` (sequência local), `schema_version`, `op_type`, `targets` (lista de node_ids), `payload`, `inverse`, `blob_refs` (hashes de blobs referenciados pela operação) e `server_seq` (ordem atribuída pelo servidor na confirmação, ausente em operações apenas locais). Os dois últimos campos dependem da Change Request #23 (DEC-018).
 
 ### FR-002 (Must) [BEH]
 **Cobre:** RF-06.2

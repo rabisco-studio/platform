@@ -135,7 +135,7 @@ Compatibilidade retroativa: todo `.rbsc` de versão anterior DEVE abrir na vers�
 
 ## 8. Restrições
 
-- SQLite modo WAL obrigatório (ADR-007).
+- SQLite modo WAL obrigatório no desktop e no mobile (ADR-007). Na web (R4), o SQLite em WASM não oferece WAL: o spike (c) mediu que os VFS de OPFS recusam o modo WAL, então a web usa o diário de reversão, tratado como modo de armazenamento próprio na ADR-007 e na SPEC-027.
 - Nenhuma escrita fora da transação.
 - Tiles comprimidos com zstd no armazenamento.
 
@@ -150,7 +150,7 @@ Compatibilidade retroativa: todo `.rbsc` de versão anterior DEVE abrir na vers�
 - **Q-001:** O que acontece se o disco encher durante a escrita? **R:** A transação falha, SQLite reverte, e o app exibe erro com espaço disponível.
 - **Q-002:** E se o WAL file ficar muito grande? **R:** Checkpoint automático quando o WAL exceder 10 MB. Configurável.
 - **Q-003:** Qual compressor para tiles? **R:** zstd level 3 (balanço velocidade/tamanho). Avaliado no spike (c).
-- **Q-004:** E na web (WASM + OPFS)? **R:** SQLite compilado para WASM via sqlite-wasm com OPFS backend. Validado no spike (c).
+- **Q-004:** E na web (WASM + OPFS)? **R:** SQLite compilado para WASM via sqlite-wasm com OPFS, **sem WAL** (diário de reversão), conforme o spike (c); a decisão de VFS e de `synchronous` para a web é da SPEC-027.
 - **Q-005:** O formato prevê mipmaps de tiles? **R:** Não no R1. `tile_refs` já inclui a coluna `mip` (sempre 0 no R1), para que mipmaps não exijam migração destrutiva (ADR-007).
 - **Q-006:** Quem é dono do DDL? **R:** Somente esta spec. Outras specs definem registros em memória (`NodeRecord`, `OpRecord`) e referenciam o arquivo `rbsc-schema-v1.sql`.
 

@@ -36,6 +36,7 @@ struct Operation {
     device_id: DeviceId,       // UUID do dispositivo
     hlc: HybridLogicalClock,   // 12 bytes: 8 timestamp_ms + 4 counter
     base_seq: u64,             // sequência local monotônica
+    blob_refs: Vec<BlobHash>,  // hashes referenciados (CR #23); o servidor não interpreta a carga
     schema_version: SemVer,
     op_type: OpType,
     targets: Vec<NodeId>,
