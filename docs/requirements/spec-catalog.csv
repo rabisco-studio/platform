@@ -16,11 +16,11 @@ spec_id,slug,titulo,area,fase,release,rigor,estado
 015,color-pipeline,Pipeline de cor e perfis (ADR-013),core,1,R1,anchored,escrita
 016,desktop-ui,"Interface desktop (Flutter): painéis, atalhos, temas, tutoriais, biblioteca local",clients,4,R1,spec-first,escrita
 017,color-mixing,Mistura de cores básica (smudge),core,2,R1,spec-first,escrita
-018,identity,Identidade e autenticação,backend,5,R2,anchored,planejada
-019,documents-versions,"Documentos, biblioteca, versões, quotas e backup na nuvem",backend,5,R2,anchored,planejada
-020,presigned-upload,Upload e download por URLs pré-assinadas,backend,5,R2,anchored,planejada
-021,sync-protocol,"Protocolo de sincronização (ADR-008, ADR-009)",contracts,5,R2,anchored,planejada
-022,backend-foundation,"Fundação do backend: segurança, observabilidade, privacidade, escalabilidade",backend,5,R2,anchored,planejada
+018,identity,Identidade e autenticação,backend,5,R2,anchored,escrita
+019,documents-versions,"Documentos, biblioteca, versões, quotas e backup na nuvem",backend,5,R2,anchored,escrita
+020,presigned-upload,Upload e download por URLs pré-assinadas,backend,5,R2,anchored,escrita
+021,sync-protocol,"Protocolo de sincronização (ADR-008, ADR-009)",contracts,5,R2,anchored,escrita
+022,backend-foundation,"Fundação do backend: segurança, observabilidade, privacidade, escalabilidade",backend,5,R2,anchored,escrita
 023,sharing-permissions,Compartilhamento e permissões,backend,6,R3,anchored,planejada
 024,realtime-collab,Colaboração em tempo real (ADR-010),core,6,R3,anchored,planejada
 025,comments,Comentários e revisão,backend,6,R3,spec-first,planejada

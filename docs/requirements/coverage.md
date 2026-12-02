@@ -7,15 +7,15 @@ Gerado a partir de `requirements-catalog.csv`, `spec-catalog.csv` e das specs es
 ## Resumo
 
 - Requisitos catalogados: **132** (81 RF + 51 RNF)
-- Specs no plano: **37**; escritas: **17**; planejadas: **20**
-- Requisitos com cobertura em spec escrita: **74** de 132
+- Specs no plano: **37**; escritas: **22**; planejadas: **15**
+- Requisitos com cobertura em spec escrita: **105** de 132
 
 ## Por release
 
 | Release | Requisitos | Cobertos por spec escrita | Specs no plano | Specs escritas |
 |---|---|---|---|---|
 | R1 | 78 | 73 | 17 | 17 |
-| R2 | 32 | 1 | 5 | 0 |
+| R2 | 32 | 32 | 5 | 5 |
 | R3 | 10 | 0 | 3 | 0 |
 | R4 | 10 | 0 | 5 | 0 |
 | R5 | 2 | 0 | 7 | 0 |
@@ -41,11 +41,11 @@ Gerado a partir de `requirements-catalog.csv`, `spec-catalog.csv` e das specs es
 | SPEC-015 | Pipeline de cor e perfis | 1 | R1 | anchored | escrita | requirements:draft | 9 | 9 | 31 |
 | SPEC-016 | Interface desktop | 4 | R1 | spec-first | escrita | requirements:draft | 9 | 10 | 35 |
 | SPEC-017 | Mistura de cores básica | 2 | R1 | spec-first | escrita | requirements:draft | 4 | 5 | 16 |
-| SPEC-018 | Identidade e autenticação | 5 | R2 | anchored | planejada | - | - | - | - |
-| SPEC-019 | Documentos, biblioteca, versões, quotas e backup na nuvem | 5 | R2 | anchored | planejada | - | - | - | - |
-| SPEC-020 | Upload e download por URLs pré-assinadas | 5 | R2 | anchored | planejada | - | - | - | - |
-| SPEC-021 | Protocolo de sincronização | 5 | R2 | anchored | planejada | - | - | - | - |
-| SPEC-022 | Fundação do backend: segurança, observabilidade, privacidade, escalabilidade | 5 | R2 | anchored | planejada | - | - | - | - |
+| SPEC-018 | Identidade e autenticação | 5 | R2 | anchored | escrita | requirements:draft | 9 | 10 | 35 |
+| SPEC-019 | Documentos, biblioteca, versões, quotas e backup na nuvem | 5 | R2 | anchored | escrita | requirements:draft | 9 | 8 | 28 |
+| SPEC-020 | Upload e download por URLs pré-assinadas | 5 | R2 | anchored | escrita | requirements:draft | 7 | 8 | 26 |
+| SPEC-021 | Protocolo de sincronização | 5 | R2 | anchored | escrita | requirements:draft | 9 | 9 | 33 |
+| SPEC-022 | Fundação do backend: segurança, observabilidade, privacidade, escalabilidade | 5 | R2 | anchored | escrita | requirements:draft | 10 | 9 | 34 |
 | SPEC-023 | Compartilhamento e permissões | 6 | R3 | anchored | planejada | - | - | - | - |
 | SPEC-024 | Colaboração em tempo real | 6 | R3 | anchored | planejada | - | - | - | - |
 | SPEC-025 | Comentários e revisão | 6 | R3 | spec-first | planejada | - | - | - | - |

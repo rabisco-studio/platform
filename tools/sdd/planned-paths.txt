@@ -1,3 +1,11 @@
 # Caminhos citados em specs que serão criados pelas tarefas. Um por linha.
 contracts/document-format/tile.json
 docs/architecture/fidelity-matrix.md
+contracts/api/identity.yaml
+contracts/api/documents.yaml
+contracts/api/blobs.yaml
+contracts/api/sync.yaml
+contracts/api/sharing.yaml
+contracts/api/comments.yaml
+contracts/events/collab.asyncapi.yaml
+contracts/plugin-api/plugin-api.yaml

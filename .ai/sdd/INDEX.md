@@ -23,11 +23,11 @@ Fonte: `docs/requirements/spec-catalog.csv` e arquivos `.status`. Este índice �
 | [SPEC-015](specs/015-color-pipeline/requirements.md) | Pipeline de cor e perfis | R1 | 1 | anchored | escrita | requirements:draft |
 | [SPEC-016](specs/016-desktop-ui/requirements.md) | Interface desktop | R1 | 4 | spec-first | escrita | requirements:draft |
 | [SPEC-017](specs/017-color-mixing/requirements.md) | Mistura de cores básica | R1 | 2 | spec-first | escrita | requirements:draft |
-| SPEC-018 | Identidade e autenticação | R2 | 5 | anchored | planejada | não iniciada |
-| SPEC-019 | Documentos, biblioteca, versões, quotas e backup na nuvem | R2 | 5 | anchored | planejada | não iniciada |
-| SPEC-020 | Upload e download por URLs pré-assinadas | R2 | 5 | anchored | planejada | não iniciada |
-| SPEC-021 | Protocolo de sincronização | R2 | 5 | anchored | planejada | não iniciada |
-| SPEC-022 | Fundação do backend: segurança, observabilidade, privacidade, escalabilidade | R2 | 5 | anchored | planejada | não iniciada |
+| [SPEC-018](specs/018-identity/requirements.md) | Identidade e autenticação | R2 | 5 | anchored | escrita | requirements:draft |
+| [SPEC-019](specs/019-documents-versions/requirements.md) | Documentos, biblioteca, versões, quotas e backup na nuvem | R2 | 5 | anchored | escrita | requirements:draft |
+| [SPEC-020](specs/020-presigned-upload/requirements.md) | Upload e download por URLs pré-assinadas | R2 | 5 | anchored | escrita | requirements:draft |
+| [SPEC-021](specs/021-sync-protocol/requirements.md) | Protocolo de sincronização | R2 | 5 | anchored | escrita | requirements:draft |
+| [SPEC-022](specs/022-backend-foundation/requirements.md) | Fundação do backend: segurança, observabilidade, privacidade, escalabilidade | R2 | 5 | anchored | escrita | requirements:draft |
 | SPEC-023 | Compartilhamento e permissões | R3 | 6 | anchored | planejada | não iniciada |
 | SPEC-024 | Colaboração em tempo real | R3 | 6 | anchored | planejada | não iniciada |
 | SPEC-025 | Comentários e revisão | R3 | 6 | spec-first | planejada | não iniciada |

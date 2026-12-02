@@ -23,11 +23,11 @@ Roteador das 37 specs do plano: **uma linha por spec** e os links para os docume
 | SPEC-015 | Pipeline de cor e perfis (ADR-013) | [requirements](015-color-pipeline/requirements.md) · [design](015-color-pipeline/design.md) · [tasks](015-color-pipeline/tasks.md) |
 | SPEC-016 | Interface desktop em Flutter: painéis, atalhos, temas, tutoriais e biblioteca local | [requirements](016-desktop-ui/requirements.md) · [design](016-desktop-ui/design.md) · [tasks](016-desktop-ui/tasks.md) |
 | SPEC-017 | Mistura de cores básica (smudge) | [requirements](017-color-mixing/requirements.md) · [design](017-color-mixing/design.md) · [tasks](017-color-mixing/tasks.md) |
-| SPEC-018 | Identidade e autenticação de usuários | — |
-| SPEC-019 | Documentos, biblioteca, versões, quotas e backup na nuvem | — |
-| SPEC-020 | Upload e download de arquivos por URLs pré-assinadas | — |
-| SPEC-021 | Protocolo de sincronização, como contrato (ADR-008 e ADR-009) | — |
-| SPEC-022 | Fundação do backend: segurança, observabilidade, privacidade e escalabilidade | — |
+| SPEC-018 | Identidade e autenticação de usuários | [requirements](018-identity/requirements.md) · [design](018-identity/design.md) · [tasks](018-identity/tasks.md) |
+| SPEC-019 | Documentos, biblioteca, versões, quotas e backup na nuvem | [requirements](019-documents-versions/requirements.md) · [design](019-documents-versions/design.md) · [tasks](019-documents-versions/tasks.md) |
+| SPEC-020 | Upload e download de arquivos por URLs pré-assinadas | [requirements](020-presigned-upload/requirements.md) · [design](020-presigned-upload/design.md) · [tasks](020-presigned-upload/tasks.md) |
+| SPEC-021 | Protocolo de sincronização, como contrato (ADR-008 e ADR-009) | [requirements](021-sync-protocol/requirements.md) · [design](021-sync-protocol/design.md) · [tasks](021-sync-protocol/tasks.md) |
+| SPEC-022 | Fundação do backend: segurança, observabilidade, privacidade e escalabilidade | [requirements](022-backend-foundation/requirements.md) · [design](022-backend-foundation/design.md) · [tasks](022-backend-foundation/tasks.md) |
 | SPEC-023 | Compartilhamento de documentos e permissões | — |
 | SPEC-024 | Colaboração em tempo real (ADR-010) | — |
 | SPEC-025 | Comentários e revisão | — |
