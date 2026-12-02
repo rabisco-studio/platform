@@ -15,6 +15,7 @@ Roteador dos documentos de `docs/governance/`: **uma linha por documento**. Ao a
 | [team-workflow.md](team-workflow.md) | Fluxo da equipe: regras de convivência, gates, branches, quem edita o quê e as automações | Antes de abrir o primeiro PR |
 | [issue-conventions.md](issue-conventions.md) | Qual formulário de issue usar, labels, milestones e o ciclo de vida do quadro | Ao abrir uma issue |
 | [change-control.md](change-control.md) | Como mudar documento aprovado: Change Request, classes C0 a C4 e reabertura do gate | Antes de mexer em algo aprovado |
+| [change-requests-rascunho.md](change-requests-rascunho.md) | Rascunhos das Change Requests decorrentes das respostas do PO em 2026-12-02 (nenhuma aberta) | Antes dos gates G2 da SPEC-001 |
 | [document-control.md](document-control.md) | Ciclo de vida dos documentos (rascunho, aprovado, substituído) e regra dos arquivos gerados | Ao criar ou aposentar um documento |
 | [decision-log.md](decision-log.md) | Decisões do projeto (`DEC-nnn`), abertas e tomadas, com padrão recomendado e prazo | Para saber o que já foi decidido |
 | [risk-register.md](risk-register.md) | Riscos (`RSK-nn`) com probabilidade, impacto e mitigação | Em toda revisão de gate |
