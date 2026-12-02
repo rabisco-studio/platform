@@ -17,6 +17,8 @@ Rascunhos das Change Requests que decorrem das respostas do PO em 2026-12-02 ([D
 
 **Mudança proposta:** (1) tiles armazenados em 16 bits por canal, RGBA, alfa pré-multiplicado, em todas as plataformas (512 KiB por tile); (2) `bit_depth` do documento (8 ou 16) passa a descrever a profundidade nominal de exibição e exportação; (3) criar `tile.json` descrevendo o tile de 16 bits; (4) revisar a hipótese de 8 bits em mobile e web da ADR-013.
 
+**Condição de aprovação (2026-12-02, após o spike (a)):** aprovar somente depois que a SPEC-006 demonstrar que R-A cabe por remoção de tiles; o spike (a) mediu falha de memória em Vulkan com 30 camadas cheias em 16 bits numa GPU integrada, e o plano alternativo é um modo de trabalho em 8 bits com aviso, que só vale com decisão do PO.
+
 **Impacto:** memória de R-A cheio passa de 1.920 MiB para 3.840 MiB (spike (d)), o que torna a meta de 1,5 GB (RNF-01.6) dependente da remoção de tiles e do cache de grupo; tablets e web ficam mais apertados (SPEC-026, SPEC-027); a DEC-004 e o spike (a) passam a validar esse custo. Sem arquivos `.rbsc` existentes, não há migração.
 
 ## CR-B — Forma de texto na cena

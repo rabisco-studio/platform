@@ -126,6 +126,7 @@ Em 10.000 ciclos de pintura, remoção forçada e releitura, 0 tiles modificados
 - **D-003:** O render consome tiles por uma interface `TileSource` (SPEC-004), implementada pelo cache desta spec sobre o `TileStore` da SPEC-001.
 - **D-004:** A remoção sob pressão do sistema operacional é "Should" no R1 porque os sinais variam entre plataformas; no desktop o limite fixo basta.
 - **D-006:** Por decisão do PO (SPEC-015 D-003), os tiles são armazenados em 16 bits por canal em todas as plataformas (512 KiB por tile); os orçamentos desta spec contam bytes e passam a refletir esse tamanho.
+- **D-007:** Condição para aprovar a CR-A (tiles de 16 bits em todas as plataformas): esta spec deve demonstrar que R-A cabe no orçamento por remoção de tiles. O spike (a) mediu que 30 camadas cheias em 16 bits (3.840 MiB) falham por falta de memória em Vulkan numa GPU integrada. Se não couber nos dispositivos do perfil mínimo (DEC-004), o plano alternativo é um modo de trabalho em 8 bits com aviso, que só vale com decisão do PO.
 - **D-005:** O hash é calculado ao consolidar o tile, não por dab, para manter o custo da pintura (BLAKE3 cerca de 1 GB/s ou mais por núcleo, a medir).
 
 ## 10. Implementation FAQ

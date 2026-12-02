@@ -96,7 +96,7 @@ O SISTEMA DEVE suportar pan, zoom e rotação da visão, selecionando apenas os 
 
 ### FR-007 (Must) [BEH]
 **Cobre:** RNF-01.7
-O SISTEMA DEVE manter rastreamento de regiões sujas e redesenhar apenas as camadas, os grupos e as regiões que mudaram desde o último quadro, reaproveitando o resultado em cache dos demais.
+O SISTEMA DEVE manter rastreamento de regiões sujas e redesenhar apenas as camadas, os grupos e as regiões que mudaram desde o último quadro, reaproveitando o resultado em cache dos demais. O cache de composição de grupo é requisito de desempenho: o spike (a) mediu que a composição direta de 30 camadas em tela cheia fica acima de 16,6 ms no desktop nativo em GPU integrada, e que reconstruir o cache inteiro custa cerca de 50 ms em 8 bits e 98 ms em 16 bits; por isso a atualização do cache DEVE ser por região suja.
 
 ### FR-008 (Must) [BEH]
 **Cobre:** RF-05.1
@@ -146,6 +146,7 @@ O custo de um quadro com uma região suja pequena (um traço) DEVE ser proporcio
 - **D-002:** O render recebe vetores como lista de desenho (triângulos e pintura) produzida pelo `vector-engine`; testes da SPEC-004 usam listas feitas à mão.
 - **D-003:** Pincel e render dividem o mesmo `GpuContext` e a mesma fila (SPEC-005).
 - **D-004:** Golden images: tolerância de 2/255 por canal, mesma da SPEC-001 AC-008, comparando contra a referência em CPU da SPEC-015.
+- **D-005:** O cache de composição de grupo e a atualização por região suja são requisitos de desempenho, por evidência do spike (a) (ADR-001 e ADR-002).
 
 ## 10. Implementation FAQ
 
