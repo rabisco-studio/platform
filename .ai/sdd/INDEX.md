@@ -28,9 +28,9 @@ Fonte: `docs/requirements/spec-catalog.csv` e arquivos `.status`. Este índice �
 | [SPEC-020](specs/020-presigned-upload/requirements.md) | Upload e download por URLs pré-assinadas | R2 | 5 | anchored | escrita | requirements:draft |
 | [SPEC-021](specs/021-sync-protocol/requirements.md) | Protocolo de sincronização | R2 | 5 | anchored | escrita | requirements:draft |
 | [SPEC-022](specs/022-backend-foundation/requirements.md) | Fundação do backend: segurança, observabilidade, privacidade, escalabilidade | R2 | 5 | anchored | escrita | requirements:draft |
-| SPEC-023 | Compartilhamento e permissões | R3 | 6 | anchored | planejada | não iniciada |
-| SPEC-024 | Colaboração em tempo real | R3 | 6 | anchored | planejada | não iniciada |
-| SPEC-025 | Comentários e revisão | R3 | 6 | spec-first | planejada | não iniciada |
+| [SPEC-023](specs/023-sharing-permissions/requirements.md) | Compartilhamento e permissões | R3 | 6 | anchored | escrita | requirements:draft |
+| [SPEC-024](specs/024-realtime-collab/requirements.md) | Colaboração em tempo real | R3 | 6 | anchored | escrita | requirements:draft |
+| [SPEC-025](specs/025-comments/requirements.md) | Comentários e revisão | R3 | 6 | spec-first | escrita | requirements:draft |
 | SPEC-026 | iPadOS e Android; gestos multitouch | R4 | 7 | spec-first | planejada | não iniciada |
 | SPEC-027 | Cliente web | R4 | 7 | anchored | planejada | não iniciada |
 | SPEC-028 | Interface responsiva entre dispositivos | R4 | 7 | spec-first | planejada | não iniciada |

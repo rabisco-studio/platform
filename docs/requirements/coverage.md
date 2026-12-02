@@ -7,8 +7,8 @@ Gerado a partir de `requirements-catalog.csv`, `spec-catalog.csv` e das specs es
 ## Resumo
 
 - Requisitos catalogados: **132** (81 RF + 51 RNF)
-- Specs no plano: **37**; escritas: **22**; planejadas: **15**
-- Requisitos com cobertura em spec escrita: **105** de 132
+- Specs no plano: **37**; escritas: **25**; planejadas: **12**
+- Requisitos com cobertura em spec escrita: **115** de 132
 
 ## Por release
 
@@ -16,7 +16,7 @@ Gerado a partir de `requirements-catalog.csv`, `spec-catalog.csv` e das specs es
 |---|---|---|---|---|
 | R1 | 78 | 73 | 17 | 17 |
 | R2 | 32 | 32 | 5 | 5 |
-| R3 | 10 | 0 | 3 | 0 |
+| R3 | 10 | 10 | 3 | 3 |
 | R4 | 10 | 0 | 5 | 0 |
 | R5 | 2 | 0 | 7 | 0 |
 
@@ -46,9 +46,9 @@ Gerado a partir de `requirements-catalog.csv`, `spec-catalog.csv` e das specs es
 | SPEC-020 | Upload e download por URLs pré-assinadas | 5 | R2 | anchored | escrita | requirements:draft | 7 | 8 | 26 |
 | SPEC-021 | Protocolo de sincronização | 5 | R2 | anchored | escrita | requirements:draft | 9 | 9 | 33 |
 | SPEC-022 | Fundação do backend: segurança, observabilidade, privacidade, escalabilidade | 5 | R2 | anchored | escrita | requirements:draft | 10 | 9 | 34 |
-| SPEC-023 | Compartilhamento e permissões | 6 | R3 | anchored | planejada | - | - | - | - |
-| SPEC-024 | Colaboração em tempo real | 6 | R3 | anchored | planejada | - | - | - | - |
-| SPEC-025 | Comentários e revisão | 6 | R3 | spec-first | planejada | - | - | - | - |
+| SPEC-023 | Compartilhamento e permissões | 6 | R3 | anchored | escrita | requirements:draft | 9 | 7 | 26 |
+| SPEC-024 | Colaboração em tempo real | 6 | R3 | anchored | escrita | requirements:draft | 8 | 8 | 29 |
+| SPEC-025 | Comentários e revisão | 6 | R3 | spec-first | escrita | requirements:draft | 5 | 4 | 13 |
 | SPEC-026 | iPadOS e Android; gestos multitouch | 7 | R4 | spec-first | planejada | - | - | - | - |
 | SPEC-027 | Cliente web | 7 | R4 | anchored | planejada | - | - | - | - |
 | SPEC-028 | Interface responsiva entre dispositivos | 7 | R4 | spec-first | planejada | - | - | - | - |

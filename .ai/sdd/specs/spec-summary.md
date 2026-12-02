@@ -28,9 +28,9 @@ Roteador das 37 specs do plano: **uma linha por spec** e os links para os docume
 | SPEC-020 | Upload e download de arquivos por URLs pré-assinadas | [requirements](020-presigned-upload/requirements.md) · [design](020-presigned-upload/design.md) · [tasks](020-presigned-upload/tasks.md) |
 | SPEC-021 | Protocolo de sincronização, como contrato (ADR-008 e ADR-009) | [requirements](021-sync-protocol/requirements.md) · [design](021-sync-protocol/design.md) · [tasks](021-sync-protocol/tasks.md) |
 | SPEC-022 | Fundação do backend: segurança, observabilidade, privacidade e escalabilidade | [requirements](022-backend-foundation/requirements.md) · [design](022-backend-foundation/design.md) · [tasks](022-backend-foundation/tasks.md) |
-| SPEC-023 | Compartilhamento de documentos e permissões | — |
-| SPEC-024 | Colaboração em tempo real (ADR-010) | — |
-| SPEC-025 | Comentários e revisão | — |
+| SPEC-023 | Compartilhamento de documentos e permissões | [requirements](023-sharing-permissions/requirements.md) · [design](023-sharing-permissions/design.md) · [tasks](023-sharing-permissions/tasks.md) |
+| SPEC-024 | Colaboração em tempo real (ADR-010) | [requirements](024-realtime-collab/requirements.md) · [design](024-realtime-collab/design.md) · [tasks](024-realtime-collab/tasks.md) |
+| SPEC-025 | Comentários e revisão | [requirements](025-comments/requirements.md) · [design](025-comments/design.md) · [tasks](025-comments/tasks.md) |
 | SPEC-026 | Clientes iPadOS e Android, com gestos multitouch | — |
 | SPEC-027 | Cliente web (ADR-004) | — |
 | SPEC-028 | Interface responsiva entre dispositivos | — |
