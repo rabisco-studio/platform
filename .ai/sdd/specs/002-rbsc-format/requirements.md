@@ -1,6 +1,6 @@
 # SPEC-002: Formato `.rbsc` e Ciclo de Vida do Documento — Criação, Abertura, Salvamento, Recuperação e Migração
 
-**Status:** requirements:draft
+**Status:** requirements:approved
 **Área:** core
 **Release:** R1
 **Rigor:** anchored

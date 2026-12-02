@@ -1,6 +1,6 @@
 # SPEC-003: Modelo de Operações e Undo/Redo
 
-**Status:** requirements:draft
+**Status:** requirements:approved
 **Área:** core
 **Release:** R1
 **Rigor:** anchored
