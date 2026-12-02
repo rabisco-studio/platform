@@ -51,10 +51,7 @@ def plan_spec(root, nnn, slug, titulo, area, fase, release, rigor, req_ids=()):
                      f'{rid},RF,Teste,Requisito de teste,Must,{release},SPEC-{nnn},,teste')
     summary = root / '.ai/sdd/specs/spec-summary.md'
     text = summary.read_text(encoding='utf-8')
-    nl = '
-' if '
-' in text else '
-'
+    nl = '\r\n' if '\r\n' in text else '\n'
     lines = text.split(nl)
     last = max(i for i, ln in enumerate(lines) if ln.startswith('| SPEC-'))
     lines.insert(last + 1, f'| SPEC-{nnn} | {titulo} | — |')

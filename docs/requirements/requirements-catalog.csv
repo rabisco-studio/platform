@@ -80,54 +80,54 @@ RF-10.4,RF,Interface,Gestos multitouch,Should,R4,SPEC-026,,fonte (v2 §8.12)
 RF-10.5,RF,Interface,Interface para canetas digitais,Must,R1,SPEC-005,,fonte (v2 §8.12)
 RF-10.6,RF,Interface,Configuração de temas,Should,R1,SPEC-016,,fonte (v2 §8.12)
 RF-10.7,RF,Interface,Tutoriais e documentação contextual (mínimos no R1),Should,R1,SPEC-016,,fonte (v2 §8.12)
-RNF-01.1,RNF,Desempenho,Buscar renderização a 60 FPS em dispositivos de referência,Must,R1,SPEC-004,"60 fps sustentados; frame time p95 ≤ 16,6 ms em pan, zoom e pintura (R-A)",proposta (revisão 2026-11-25; aprovar com o PO)
-RNF-01.2,RNF,Desempenho,Suportar telas de 120 Hz ou superiores quando o hardware permitir,Should,R1,SPEC-004,"p95 ≤ 8,3 ms onde houver suporte (tablet de referência)",proposta (revisão 2026-11-25; aprovar com o PO)
-RNF-01.3,RNF,Desempenho,Minimizar a latência entre o movimento da caneta e o traço,Must,R1,SPEC-005,Entrada até a tela p95 ≤ 30 ms (meta 20 ms em tablets de ponta),proposta (revisão 2026-11-25; aprovar com o PO)
-RNF-01.4,RNF,Desempenho,Operações gráficas intensivas preferencialmente na GPU,Must,R1,SPEC-004,,proposta (revisão 2026-11-25; aprovar com o PO)
-RNF-01.5,RNF,Desempenho,Carregamento progressivo de documentos grandes,Must,R1,SPEC-002,Primeiro quadro de R-A em ≤ 2 s no desktop de referência,proposta (revisão 2026-11-25; aprovar com o PO)
-RNF-01.6,RNF,Desempenho,Renderização por tiles para documentos de grandes dimensões,Must,R1,SPEC-006,"R-A com memória de trabalho ≤ 1,5 GB, com remoção de tiles sob pressão",proposta (revisão 2026-11-25; aprovar com o PO)
-RNF-01.7,RNF,Desempenho,Evitar recálculos desnecessários de elementos que não mudaram,Should,R1,SPEC-004,,proposta (revisão 2026-11-25; aprovar com o PO)
-RNF-02.1,RNF,Confiabilidade,Preservar alterações locais mesmo sem conexão,Must,R1,SPEC-002,Autosave local: confirmação p95 ≤ 100 ms após o fim do traço,proposta (revisão 2026-11-25; aprovar com o PO)
-RNF-02.2,RNF,Confiabilidade,Recuperar documentos após encerramento inesperado,Must,R1,SPEC-002,Perda de no máximo o traço em andamento; 0 corrupções em 1.000 interrupções forçadas,proposta (revisão 2026-11-25; aprovar com o PO)
-RNF-02.3,RNF,Confiabilidade,Não depender da nuvem para abrir documentos locais,Must,R1,SPEC-002,,proposta (revisão 2026-11-25; aprovar com o PO)
-RNF-02.4,RNF,Confiabilidade,Mecanismos de backup e recuperação,Must,R2,SPEC-019,"Nuvem: RPO ≤ 5 min e RTO ≤ 4 h (backup local: SPEC-002 FR-009, Should)",proposta (revisão 2026-11-25; aprovar com o PO)
-RNF-02.5,RNF,Confiabilidade,Evitar perda de dados durante sincronização,Must,R1,SPEC-003,0 operações confirmadas perdidas; reconciliação de 1.000 operações ≤ 10 s (R2),proposta (revisão 2026-11-25; aprovar com o PO)
-RNF-02.6,RNF,Confiabilidade,Detectar documentos corrompidos e oferecer recuperação,Must,R1,SPEC-002,,proposta (revisão 2026-11-25; aprovar com o PO)
-RNF-03.1,RNF,Multiplataforma,"Versões para Windows, macOS e Linux",Must,R1,SPEC-016,Tier 1: Windows, macOS e Linux (DEC-011),proposta (revisão 2026-11-25; aprovar com o PO)
-RNF-03.2,RNF,Multiplataforma,Versões para Android e iOS/iPadOS,Must,R4,SPEC-026,,proposta (revisão 2026-11-25; aprovar com o PO)
-RNF-03.3,RNF,Multiplataforma,Aplicação web,Must,R4,SPEC-027,,proposta (revisão 2026-11-25; aprovar com o PO)
-RNF-03.4,RNF,Multiplataforma,Compartilhar o máximo de lógica de negócio e do motor gráfico,Must,R1,GOV,Consistência visual entre GPUs: diferença máxima por canal ≤ 2/255 (sem pincel) e ≤ 4/255 (com pincel),proposta (revisão 2026-11-25; aprovar com o PO)
-RNF-03.5,RNF,Multiplataforma,Adaptar a interface às características de cada dispositivo,Must,R1,SPEC-016,,proposta (revisão 2026-11-25; aprovar com o PO)
-RNF-03.6,RNF,Multiplataforma,"Suportar mouse, touchscreen e canetas digitais",Must,R1,SPEC-005,,proposta (revisão 2026-11-25; aprovar com o PO)
-RNF-04.1,RNF,Segurança,Comunicação HTTPS,Must,R2,SPEC-022,,proposta (revisão 2026-11-25; aprovar com o PO)
-RNF-04.2,RNF,Segurança,Armazenar credenciais de maneira segura,Must,R2,SPEC-018,,proposta (revisão 2026-11-25; aprovar com o PO)
-RNF-04.3,RNF,Segurança,Autorização baseada em permissões,Must,R2,SPEC-018,,proposta (revisão 2026-11-25; aprovar com o PO)
-RNF-04.4,RNF,Segurança,Proteger documentos contra acesso não autorizado,Must,R2,SPEC-022,,proposta (revisão 2026-11-25; aprovar com o PO)
-RNF-04.5,RNF,Segurança,Criptografar dados sensíveis em repouso e em trânsito,Must,R2,SPEC-022,,proposta (revisão 2026-11-25; aprovar com o PO)
-RNF-04.6,RNF,Segurança,Controle de sessões e revogação de tokens,Must,R2,SPEC-018,,proposta (revisão 2026-11-25; aprovar com o PO)
-RNF-04.7,RNF,Segurança,Proteger APIs contra abuso e exploração,Must,R2,SPEC-022,,proposta (revisão 2026-11-25; aprovar com o PO)
-RNF-04.8,RNF,Segurança,Trilhas de auditoria para operações relevantes,Must,R2,SPEC-022,,proposta (revisão 2026-11-25; aprovar com o PO)
-RNF-05.1,RNF,Escalabilidade,Crescimento independente dos serviços quando necessário,Should,R2,SPEC-022,,proposta (revisão 2026-11-25; aprovar com o PO)
-RNF-05.2,RNF,Escalabilidade,Aumento progressivo de usuários e documentos,Must,R2,SPEC-022,,proposta (revisão 2026-11-25; aprovar com o PO)
-RNF-05.3,RNF,Escalabilidade,Separar armazenamento de objetos do banco relacional,Must,R2,SPEC-019,,proposta (revisão 2026-11-25; aprovar com o PO)
-RNF-05.4,RNF,Escalabilidade,Processamento assíncrono de exportações e operações pesadas,Should,R2,SPEC-022,,proposta (revisão 2026-11-25; aprovar com o PO)
-RNF-05.5,RNF,Escalabilidade,Distribuição de conteúdo por CDN,Should,R2,SPEC-022,,proposta (revisão 2026-11-25; aprovar com o PO)
-RNF-05.6,RNF,Escalabilidade,Escalabilidade horizontal dos componentes de aplicação,Should,R2,SPEC-022,,proposta (revisão 2026-11-25; aprovar com o PO)
-RNF-06.1,RNF,Usabilidade e acessibilidade,Adaptar a interface a diferentes tamanhos de tela,Must,R1,SPEC-016,,proposta (revisão 2026-11-25; aprovar com o PO)
-RNF-06.2,RNF,Usabilidade e acessibilidade,Temas claros e escuros,Should,R1,SPEC-016,,proposta (revisão 2026-11-25; aprovar com o PO)
-RNF-06.3,RNF,Usabilidade e acessibilidade,Navegação por teclado,Must,R1,SPEC-016,,proposta (revisão 2026-11-25; aprovar com o PO)
-RNF-06.4,RNF,Usabilidade e acessibilidade,Configurações de acessibilidade,Should,R4,SPEC-037,,proposta (revisão 2026-11-25; aprovar com o PO)
-RNF-06.5,RNF,Usabilidade e acessibilidade,Ferramentas de aprendizagem para iniciantes,Should,R1,SPEC-016,,proposta (revisão 2026-11-25; aprovar com o PO)
-RNF-06.6,RNF,Usabilidade e acessibilidade,Personalização de atalhos e painéis,Could,R4,SPEC-036,,proposta (revisão 2026-11-25; aprovar com o PO)
-RNF-07.1,RNF,Manutenibilidade,"Separação entre interface, domínio, infraestrutura e motor gráfico",Must,R1,GOV,Verificado por P-01 (regra de dependências no CI),proposta (revisão 2026-11-25; aprovar com o PO)
-RNF-07.2,RNF,Manutenibilidade,Evolução independente dos módulos,Must,R1,GOV,Verificado por `docs/architecture/crates.toml`,proposta (revisão 2026-11-25; aprovar com o PO)
-RNF-07.3,RNF,Manutenibilidade,Testes automatizados,Must,R1,GOV,`make verify`,proposta (revisão 2026-11-25; aprovar com o PO)
-RNF-07.4,RNF,Manutenibilidade,Documentar contratos entre componentes,Must,R1,SPEC-001,Fonte única em `contracts/` com conformance suite (P-06),proposta (revisão 2026-11-25; aprovar com o PO)
-RNF-07.5,RNF,Manutenibilidade,Adicionar ferramentas e extensões sem reescrever o núcleo,Should,R5,SPEC-029,"API de plugins desenhada na Fase 4, entregue na Fase 8 (ADR-012)",proposta (revisão 2026-11-25; aprovar com o PO)
-RNF-07.6,RNF,Manutenibilidade,Compatibilidade entre versões do formato nativo,Must,R1,SPEC-002,Abrir todas as versões anteriores do `.rbsc` (corpus em `tests/compat/`),proposta (revisão 2026-11-25; aprovar com o PO)
-RNF-08.1,RNF,Internacionalização,Múltiplos idiomas,Should,R4,SPEC-037,,proposta (revisão 2026-11-25; aprovar com o PO)
-RNF-08.2,RNF,Internacionalização,Convenções regionais,Could,R4,SPEC-037,,proposta (revisão 2026-11-25; aprovar com o PO)
-RNF-08.3,RNF,Internacionalização,Unidades de medida configuráveis,Could,R4,SPEC-037,,proposta (revisão 2026-11-25; aprovar com o PO)
-RNF-08.4,RNF,Internacionalização,Sistemas de escrita e fontes internacionais,Could,R4,SPEC-037,,proposta (revisão 2026-11-25; aprovar com o PO)
-RNF-09,RNF,Privacidade e conformidade,Privacidade e conformidade: LGPD/GDPR desde o desenho (ADR-018),Must,R2,SPEC-022,DPIA antes do R2; conteúdo do usuário nunca usado para treinar modelos,proposta (revisão 2026-11-25; aprovar com o PO)
-RNF-10,RNF,Observabilidade,Observabilidade (ADR-017),Must,R2,SPEC-022,SLIs de sincronização; auditoria separada dos logs,proposta (revisão 2026-11-25; aprovar com o PO)
+RNF-01.1,RNF,Desempenho,Buscar renderização a 60 FPS em dispositivos de referência,Must,R1,SPEC-004,"60 fps sustentados; frame time p95 ≤ 16,6 ms em pan, zoom e pintura (R-A)",aprovada pelo PO em 2026-12-02
+RNF-01.2,RNF,Desempenho,Suportar telas de 120 Hz ou superiores quando o hardware permitir,Should,R1,SPEC-004,"p95 ≤ 8,3 ms onde houver suporte (tablet de referência)",aprovada pelo PO em 2026-12-02
+RNF-01.3,RNF,Desempenho,Minimizar a latência entre o movimento da caneta e o traço,Must,R1,SPEC-005,Entrada até a tela p95 ≤ 30 ms (meta 20 ms em tablets de ponta),aprovada pelo PO em 2026-12-02
+RNF-01.4,RNF,Desempenho,Operações gráficas intensivas preferencialmente na GPU,Must,R1,SPEC-004,,aprovada pelo PO em 2026-12-02
+RNF-01.5,RNF,Desempenho,Carregamento progressivo de documentos grandes,Must,R1,SPEC-002,Primeiro quadro de R-A em ≤ 2 s no desktop de referência,aprovada pelo PO em 2026-12-02
+RNF-01.6,RNF,Desempenho,Renderização por tiles para documentos de grandes dimensões,Must,R1,SPEC-006,"R-A com memória de trabalho ≤ 1,5 GB, com remoção de tiles sob pressão",aprovada pelo PO em 2026-12-02
+RNF-01.7,RNF,Desempenho,Evitar recálculos desnecessários de elementos que não mudaram,Should,R1,SPEC-004,,aprovada pelo PO em 2026-12-02
+RNF-02.1,RNF,Confiabilidade,Preservar alterações locais mesmo sem conexão,Must,R1,SPEC-002,Autosave local: confirmação p95 ≤ 100 ms após o fim do traço,aprovada pelo PO em 2026-12-02
+RNF-02.2,RNF,Confiabilidade,Recuperar documentos após encerramento inesperado,Must,R1,SPEC-002,Perda de no máximo o traço em andamento; 0 corrupções em 1.000 interrupções forçadas,aprovada pelo PO em 2026-12-02
+RNF-02.3,RNF,Confiabilidade,Não depender da nuvem para abrir documentos locais,Must,R1,SPEC-002,,aprovada pelo PO em 2026-12-02
+RNF-02.4,RNF,Confiabilidade,Mecanismos de backup e recuperação,Must,R2,SPEC-019,"Nuvem: RPO ≤ 5 min e RTO ≤ 4 h (backup local: SPEC-002 FR-009, Should)",aprovada pelo PO em 2026-12-02
+RNF-02.5,RNF,Confiabilidade,Evitar perda de dados durante sincronização,Must,R1,SPEC-003,0 operações confirmadas perdidas; reconciliação de 1.000 operações ≤ 10 s (R2),aprovada pelo PO em 2026-12-02
+RNF-02.6,RNF,Confiabilidade,Detectar documentos corrompidos e oferecer recuperação,Must,R1,SPEC-002,,aprovada pelo PO em 2026-12-02
+RNF-03.1,RNF,Multiplataforma,"Versões para Windows, macOS e Linux",Must,R1,SPEC-016,Tier 1: Windows, macOS e Linux (DEC-011),aprovada pelo PO em 2026-12-02
+RNF-03.2,RNF,Multiplataforma,Versões para Android e iOS/iPadOS,Must,R4,SPEC-026,,aprovada pelo PO em 2026-12-02
+RNF-03.3,RNF,Multiplataforma,Aplicação web,Must,R4,SPEC-027,,aprovada pelo PO em 2026-12-02
+RNF-03.4,RNF,Multiplataforma,Compartilhar o máximo de lógica de negócio e do motor gráfico,Must,R1,GOV,Consistência visual entre GPUs: diferença máxima por canal ≤ 2/255 (sem pincel) e ≤ 4/255 (com pincel),aprovada pelo PO em 2026-12-02
+RNF-03.5,RNF,Multiplataforma,Adaptar a interface às características de cada dispositivo,Must,R1,SPEC-016,,aprovada pelo PO em 2026-12-02
+RNF-03.6,RNF,Multiplataforma,"Suportar mouse, touchscreen e canetas digitais",Must,R1,SPEC-005,,aprovada pelo PO em 2026-12-02
+RNF-04.1,RNF,Segurança,Comunicação HTTPS,Must,R2,SPEC-022,,aprovada pelo PO em 2026-12-02
+RNF-04.2,RNF,Segurança,Armazenar credenciais de maneira segura,Must,R2,SPEC-018,,aprovada pelo PO em 2026-12-02
+RNF-04.3,RNF,Segurança,Autorização baseada em permissões,Must,R2,SPEC-018,,aprovada pelo PO em 2026-12-02
+RNF-04.4,RNF,Segurança,Proteger documentos contra acesso não autorizado,Must,R2,SPEC-022,,aprovada pelo PO em 2026-12-02
+RNF-04.5,RNF,Segurança,Criptografar dados sensíveis em repouso e em trânsito,Must,R2,SPEC-022,,aprovada pelo PO em 2026-12-02
+RNF-04.6,RNF,Segurança,Controle de sessões e revogação de tokens,Must,R2,SPEC-018,,aprovada pelo PO em 2026-12-02
+RNF-04.7,RNF,Segurança,Proteger APIs contra abuso e exploração,Must,R2,SPEC-022,,aprovada pelo PO em 2026-12-02
+RNF-04.8,RNF,Segurança,Trilhas de auditoria para operações relevantes,Must,R2,SPEC-022,,aprovada pelo PO em 2026-12-02
+RNF-05.1,RNF,Escalabilidade,Crescimento independente dos serviços quando necessário,Should,R2,SPEC-022,,aprovada pelo PO em 2026-12-02
+RNF-05.2,RNF,Escalabilidade,Aumento progressivo de usuários e documentos,Must,R2,SPEC-022,,aprovada pelo PO em 2026-12-02
+RNF-05.3,RNF,Escalabilidade,Separar armazenamento de objetos do banco relacional,Must,R2,SPEC-019,,aprovada pelo PO em 2026-12-02
+RNF-05.4,RNF,Escalabilidade,Processamento assíncrono de exportações e operações pesadas,Should,R2,SPEC-022,,aprovada pelo PO em 2026-12-02
+RNF-05.5,RNF,Escalabilidade,Distribuição de conteúdo por CDN,Should,R2,SPEC-022,,aprovada pelo PO em 2026-12-02
+RNF-05.6,RNF,Escalabilidade,Escalabilidade horizontal dos componentes de aplicação,Should,R2,SPEC-022,,aprovada pelo PO em 2026-12-02
+RNF-06.1,RNF,Usabilidade e acessibilidade,Adaptar a interface a diferentes tamanhos de tela,Must,R1,SPEC-016,,aprovada pelo PO em 2026-12-02
+RNF-06.2,RNF,Usabilidade e acessibilidade,Temas claros e escuros,Should,R1,SPEC-016,,aprovada pelo PO em 2026-12-02
+RNF-06.3,RNF,Usabilidade e acessibilidade,Navegação por teclado,Must,R1,SPEC-016,,aprovada pelo PO em 2026-12-02
+RNF-06.4,RNF,Usabilidade e acessibilidade,Configurações de acessibilidade,Should,R4,SPEC-037,,aprovada pelo PO em 2026-12-02
+RNF-06.5,RNF,Usabilidade e acessibilidade,Ferramentas de aprendizagem para iniciantes,Should,R1,SPEC-016,,aprovada pelo PO em 2026-12-02
+RNF-06.6,RNF,Usabilidade e acessibilidade,Personalização de atalhos e painéis,Could,R4,SPEC-036,,aprovada pelo PO em 2026-12-02
+RNF-07.1,RNF,Manutenibilidade,"Separação entre interface, domínio, infraestrutura e motor gráfico",Must,R1,GOV,Verificado por P-01 (regra de dependências no CI),aprovada pelo PO em 2026-12-02
+RNF-07.2,RNF,Manutenibilidade,Evolução independente dos módulos,Must,R1,GOV,Verificado por `docs/architecture/crates.toml`,aprovada pelo PO em 2026-12-02
+RNF-07.3,RNF,Manutenibilidade,Testes automatizados,Must,R1,GOV,`make verify`,aprovada pelo PO em 2026-12-02
+RNF-07.4,RNF,Manutenibilidade,Documentar contratos entre componentes,Must,R1,SPEC-001,Fonte única em `contracts/` com conformance suite (P-06),aprovada pelo PO em 2026-12-02
+RNF-07.5,RNF,Manutenibilidade,Adicionar ferramentas e extensões sem reescrever o núcleo,Should,R5,SPEC-029,"API de plugins desenhada na Fase 4, entregue na Fase 8 (ADR-012)",aprovada pelo PO em 2026-12-02
+RNF-07.6,RNF,Manutenibilidade,Compatibilidade entre versões do formato nativo,Must,R1,SPEC-002,Abrir todas as versões anteriores do `.rbsc` (corpus em `tests/compat/`),aprovada pelo PO em 2026-12-02
+RNF-08.1,RNF,Internacionalização,Múltiplos idiomas,Should,R4,SPEC-037,,aprovada pelo PO em 2026-12-02
+RNF-08.2,RNF,Internacionalização,Convenções regionais,Could,R4,SPEC-037,,aprovada pelo PO em 2026-12-02
+RNF-08.3,RNF,Internacionalização,Unidades de medida configuráveis,Could,R4,SPEC-037,,aprovada pelo PO em 2026-12-02
+RNF-08.4,RNF,Internacionalização,Sistemas de escrita e fontes internacionais,Could,R4,SPEC-037,,aprovada pelo PO em 2026-12-02
+RNF-09,RNF,Privacidade e conformidade,Privacidade e conformidade: LGPD/GDPR desde o desenho (ADR-018),Must,R2,SPEC-022,DPIA antes do R2; conteúdo do usuário nunca usado para treinar modelos,aprovada pelo PO em 2026-12-02
+RNF-10,RNF,Observabilidade,Observabilidade (ADR-017),Must,R2,SPEC-022,SLIs de sincronização; auditoria separada dos logs,aprovada pelo PO em 2026-12-02
