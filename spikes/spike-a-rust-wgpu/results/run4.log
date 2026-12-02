@@ -1,0 +1,5 @@
+v4-cache-vulkan-rgba8 exit=0
+v4-cache-dx12-rgba8 exit=0
+v4-cache-dx12-rgba16f exit=0
+v4-cache-vulkan-rgba16f-20camadas exit=0
+done

@@ -1,0 +1,48 @@
+{
+  "firefox": {
+    "navegador": {
+      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:160.0) Gecko/20100101 Firefox/160.0",
+      "gpu": true
+    },
+    "resultado": {
+      "adaptador": {
+        "backend": "BrowserWebGpu",
+        "driver": "",
+        "driver_info": "",
+        "nome": "",
+        "tipo": "Other"
+      },
+      "config": {
+        "camadas": 30,
+        "cenario": "pan",
+        "dabs_por_quadro": 200,
+        "formato": "rgba8unorm",
+        "lado_px": 4096,
+        "mips": false,
+        "quadros": 60,
+        "viewport": [
+          1920,
+          1080
+        ]
+      },
+      "limites": {
+        "max_texture_dimension_2d": 16384
+      },
+      "memoria_cache_mib": 0,
+      "memoria_camadas_mib": 1920,
+      "reconstrucao_do_cache_ms": [],
+      "resultados": {
+        "pan_zoom": {
+          "frames": 60,
+          "max_ms": 105,
+          "mean_ms": 100.41666666666667,
+          "p50_ms": 101,
+          "p95_ms": 102,
+          "p99_ms": 102
+        }
+      },
+      "tempo_alocar_e_preencher_s": 3.527
+    },
+    "logs": []
+  }
+}

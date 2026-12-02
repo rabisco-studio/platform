@@ -1,0 +1,74 @@
+{
+  "chrome": {
+    "navegador": {
+      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+      "gpu": true
+    },
+    "resultado": {
+      "adaptador": {
+        "backend": "BrowserWebGpu",
+        "driver": "",
+        "driver_info": "",
+        "nome": "",
+        "tipo": "Other"
+      },
+      "config": {
+        "camadas": 30,
+        "cenario": "all",
+        "dabs_por_quadro": 200,
+        "formato": "rgba16float",
+        "lado_px": 4096,
+        "mips": false,
+        "quadros": 300,
+        "viewport": [
+          1920,
+          1080
+        ]
+      },
+      "limites": {
+        "max_texture_dimension_2d": 16384
+      },
+      "memoria_cache_mib": 128,
+      "memoria_camadas_mib": 3840,
+      "reconstrucao_do_cache_ms": [
+        554.1000000238419,
+        120.60000002384186,
+        113.30000007152557,
+        98.39999997615814,
+        97.39999997615814,
+        94.20000004768372
+      ],
+      "resultados": {
+        "cache_de_grupo_e_2_camadas_vivas": {
+          "frames": 300,
+          "max_ms": 10.700000047683716,
+          "mean_ms": 4.978333334128062,
+          "p50_ms": 5,
+          "p95_ms": 6.200000047683716,
+          "p99_ms": 7.400000095367432
+        },
+        "pan_zoom": {
+          "frames": 300,
+          "max_ms": 29.800000071525574,
+          "mean_ms": 13.313333334128062,
+          "p50_ms": 12.399999976158142,
+          "p95_ms": 18.799999952316284,
+          "p99_ms": 20.5
+        },
+        "pan_zoom_e_dabs": {
+          "frames": 300,
+          "max_ms": 22.300000071525574,
+          "mean_ms": 13.941000000238418,
+          "p50_ms": 13.100000023841858,
+          "p95_ms": 19.90000009536743,
+          "p99_ms": 21.5
+        }
+      },
+      "tempo_alocar_e_preencher_s": 6.344800000071525
+    },
+    "logs": [
+      "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "The powerPreference option is currently ignored when calling requestAdapter() on Windows. See https://crbug.com/369219127"
+    ]
+  }
+}

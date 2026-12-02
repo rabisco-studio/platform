@@ -1,4 +1,4 @@
-# Relatório do Spike (a) — Rust + wgpu em desktop (parte web não executada)
+# Relatório do Spike (a) — Rust + wgpu em desktop e web
 
 **Data:** 2026-12-02
 **Autor:** maria-brito15 (execução e texto com o Claude Code; revisão da autora pendente)
@@ -7,71 +7,100 @@
 **Plano:** [README.md](README.md)
 
 ## 1. Resultado em uma linha
-**INCONCLUSIVO, com o critério principal não atingido nesta máquina:** em um notebook com GPU integrada, a composição ingênua de 30 camadas de 4096×4096 ficou com frame time p95 de 18,4 ms no melhor caso (Vulkan, 8 bits), acima da meta de 16,6 ms; com 16 bits a composição ficou em 43,8 ms (DX12) e o Vulkan falhou por falta de memória. A parte web (WebGPU em Chrome e Firefox) não foi executada.
+**APROVADO COM RESSALVAS:** o mesmo código Rust com wgpu 30 renderizou raster e executou compute shaders em DX12, em Vulkan, em Chrome e em Firefox (WebGPU); o frame time p95 de R-A **só cumpre a meta de 16,6 ms com cache de composição de grupo** (nativo: 2,6 a 11,6 ms em 8 bits), enquanto a composição ingênua de 30 camadas em tela cheia fica acima da meta no desktop nativo (17,2 a 25,8 ms) e o 16 bits não cabe na GPU integrada em Vulkan sem reduzir o número de camadas.
 
 ## 2. Ambiente
 | Item | Valor |
 |---|---|
 | Dispositivo / GPU / SO | Notebook Intel Core i7-1355U, 15,7 GB de RAM, Windows 11 Home 10.0.26200; **única GPU real: Intel Iris Xe Graphics (integrada, memória compartilhada)**, vista pelo wgpu em Vulkan, DX12 e OpenGL; o "Microsoft Basic Render Driver" (software) foi ignorado |
-| Versões | Rust 1.100.0 (MSVC), wgpu 30.0.2, driver Intel 31.0.101.4953 |
+| Versões | Rust 1.100.0 (MSVC), wgpu 30.0.2, wasm-bindgen 0.2.130, driver Intel 31.0.101.4953, Chrome 158.0.8127.91, Firefox 160, Node 24.15.0, puppeteer-core 25.19.0 |
 | Commit do código do spike | Ver o commit deste relatório (branch `develop`) |
-| Código | [harness/](harness/) (`spike-a`); dados em [results/](results/) |
+| Código | [harness/](harness/) (binário `spike-a` e biblioteca WASM) e [web/](web/) (executor dos navegadores); dados em [results/](results/) |
+| Licenças das dependências | wgpu, bytemuck, pollster, futures-channel, serde e serde_json: MIT ou Apache-2.0; wasm-bindgen, web-sys e js-sys: MIT ou Apache-2.0; puppeteer-core: Apache-2.0. Nenhuma é copyleft (verificação por leitura dos `Cargo.toml`; a verificação automatizada de licenças do CI ainda não existe) |
 
 ## 3. Números medidos
 | Critério (do plano) | Meta | Medido | Passou? |
 |---|---|---|---|
-| Frame time p95 em R-A no desktop de referência | ≤ 16,6 ms | Vulkan 8 bits: **18,4 ms** (pan e zoom) e 19,4 ms (com 200 dabs por quadro); DX12 8 bits: 23,2 ms e 49,5 ms; DX12 16 bits (rgba16float): 43,8 ms e 43,7 ms; **Vulkan 16 bits: falha "Out of Memory"** | **Não** (melhor caso 10% acima da meta) |
-| WebGPU funciona em Chrome e Firefox (versões atuais) | funciona | **Não executado** | Pendente |
-| Compute shader executa sem erro em desktop e web | sem erro | Desktop: o preenchimento das camadas e o stamping de 200 dabs por quadro executaram sem erro em DX12 e Vulkan; web: não executado | Desktop sim; web pendente |
+| Frame time p95 em R-A (30 camadas de 4096×4096, viewport 1920×1080) | ≤ 16,6 ms | **Composição ingênua (30 desenhos em tela cheia):** Vulkan 8 bits 17,2 / 18,5 / 17,2 ms (3 execuções); DX12 8 bits 25,2 / 21,3 / 25,8 ms; Chrome (WebGPU) 8 bits 10,5 / 10,8 ms. **Com cache de grupo (1 textura em cache + 2 camadas vivas):** Vulkan 8 bits 2,6 a 3,3 ms; DX12 8 bits 6,1 a 11,6 ms; Chrome 5,9 ms | **Sem cache: não no nativo, sim no Chrome. Com cache: sim** |
+| WebGPU funciona em Chrome e Firefox (versões atuais) | funciona | Chrome 158: render e compute executaram, inclusive R-A completo (30 × 4096², 8 e 16 bits). Firefox 160 (com janela): render e compute executaram, inclusive R-A de 8 bits; o tempo de quadro medido (~100 ms) é artefato da medição, ver seção 4 | **Sim** (funcionalidade); tempo no Firefox não medido |
+| Compute shader executa sem erro em desktop e web | sem erro | Desktop (DX12 e Vulkan) e Chrome: preenchimento de camadas e stamping de 200 dabs por quadro sem erro; Firefox: preenchimento de camadas sem erro (cenário de dabs não executado) | **Sim** |
 
-Detalhe dos tempos de quadro (ms, 600 quadros por configuração, R-A = 30 camadas de 4096×4096, viewport de 1920×1080):
+Tempos de quadro no desktop nativo (ms; 600 quadros por configuração, três execuções onde indicado; as execuções iniciais, feitas enquanto outras ferramentas usavam CPU, foram descartadas e refeitas):
 
-| Backend e formato | Cenário | Média | p50 | p95 | p99 | Máximo |
-|---|---|---|---|---|---|---|
-| Vulkan, rgba8 (1.920 MiB) | pan e zoom | 9,6 | 7,1 | 18,4 | 28,1 | 67,7 |
-| Vulkan, rgba8 | pan, zoom e 200 dabs | 10,5 | 7,9 | 19,4 | 28,2 | 126,5 |
-| DX12, rgba8 | pan e zoom | 14,5 | 13,1 | 23,2 | 39,5 | 151,8 |
-| DX12, rgba8 | pan, zoom e 200 dabs | 20,9 | 16,5 | 49,5 | 156,1 | 287,8 |
-| DX12, rgba16float (3.840 MiB) | pan e zoom | 24,8 | 20,7 | 43,8 | 54,8 | 256,3 |
-| DX12, rgba16float | pan, zoom e 200 dabs | 26,7 | 23,4 | 43,7 | 56,5 | 155,1 |
-| Vulkan, rgba16float (3.840 MiB) | — | falha: `wgpu error: Out of Memory` | | | | |
+| Configuração | Cenário | p50 | p95 | p99 |
+|---|---|---|---|---|
+| Vulkan, 8 bits, 1.920 MiB (3 execuções) | pan e zoom | 9,1 a 10,2 | 17,2 a 18,5 | 19,0 a 21,2 |
+| | pan, zoom e 200 dabs | 9,6 a 11,3 | 17,3 a 19,0 | 20,5 a 26,2 |
+| | cache de grupo + 2 camadas | 1,7 a 1,8 | 2,6 a 3,3 | 3,6 a 6,9 |
+| Vulkan, 8 bits, com níveis de detalhe (mipmaps), 2.560 MiB | pan e zoom | 9,0 | 15,0 | 30,6 |
+| DX12, 8 bits (3 execuções) | pan e zoom | 14,1 a 15,3 | 21,3 a 25,8 | 28,8 a 36,1 |
+| | pan, zoom e dabs | 16,6 a 20,6 | 24,1 a 32,1 | 28,9 a 52,6 |
+| | cache de grupo + 2 camadas | 3,4 a 4,7 | 6,1 a 11,6 | 7,9 a 24,4 |
+| DX12, 8 bits, com mipmaps | pan e zoom | 13,7 | 25,1 | 63,6 |
+| DX12, 16 bits (rgba16float), 3.840 MiB | pan e zoom | 23,9 | 41,1 | 45,5 |
+| | cache de grupo + 2 camadas | 5,1 | 17,6 (8,4 em outra execução) | 55,0 |
+| DX12, 16 bits, com mipmaps, 5.120 MiB | pan e zoom | 21,5 | 53,6 | 95,0 |
+| Vulkan, 16 bits, **20** camadas, 2.560 MiB | pan e zoom | 14,4 | 25,6 | 26,5 |
+| | cache de grupo + 2 camadas | 3,0 | 5,4 | 8,6 |
+| Vulkan, 16 bits, **30** camadas, 3.840 MiB | — | falha: `wgpu error: Out of Memory` (duas vezes) | | |
+
+**Custo de reconstruir o cache de grupo** (compor 28 camadas em resolução do documento): cerca de 50 ms em 8 bits (DX12: 49,6 ms; Vulkan: 46 a 51 ms), cerca de 98 ms em 16 bits no DX12 e cerca de 63 ms com 20 camadas em 16 bits no Vulkan (a primeira reconstrução custa mais: 68 a 506 ms, por aquecimento do pipeline).
+
+Tempos no navegador (Chrome 158, WASM + WebGPU, mesma GPU, viewport 1920×1080, 300 quadros, 2 execuções em 8 bits e 1 em 16 bits):
+
+| Formato | Cenário | p50 | p95 | p99 |
+|---|---|---|---|---|
+| 8 bits | pan e zoom | 6,9 a 7,0 | 10,5 a 10,8 | 11,5 a 11,8 |
+| 8 bits | pan, zoom e dabs | 7,5 a 7,9 | 10,6 a 11,3 | 11,5 a 12,2 |
+| 8 bits | cache de grupo + 2 camadas | 4,4 a 4,5 | 5,9 | 6,6 a 7,0 |
+| 16 bits (rgba16float) | pan e zoom | 12,4 | 18,8 | 20,5 |
+| 16 bits | cache de grupo + 2 camadas | 5,0 | 6,2 | 7,4 |
+
+Tamanho do pacote WASM: 415 KB (sem `wasm-opt` e sem compressão).
 
 **Método e amostras.**
-- **O que foi medido:** por quadro, o tempo de relógio de parede desde a gravação das uniformes até o fim da execução na GPU (`submit` seguido de `poll` com espera). Inclui o custo de CPU de montar os comandos. Sem janela e sem sincronização vertical.
-- **Cena:** 30 texturas de 4096×4096, preenchidas por compute shader com cores semitransparentes, compostas em 30 desenhos de tela cheia (um por camada, mesclagem normal com alfa pré-multiplicado) sobre um alvo de 1920×1080, com pan e zoom animados (zoom de 1× a 2,5×). Cada camada cobre o viewport inteiro, o que é o pior caso para o preenchimento de pixels.
-- **Cenário com dabs:** além do desenho, 200 dabs sintéticos por quadro gravados em uma camada por um segundo compute shader (apenas escrita; sem leitura e mistura com o destino).
-- **Amostras:** 30 quadros de aquecimento descartados e 600 quadros medidos por configuração, **uma única execução por configuração**.
+- **O que foi medido:** por quadro, o tempo de relógio de parede desde a gravação das uniformes até o aviso de término do trabalho na GPU (`on_submitted_work_done`; no desktop, com `poll` bloqueante). Sem janela, sem sincronização vertical e sem timestamps de GPU.
+- **Cena:** 30 texturas de 4096×4096 preenchidas por compute shader com cores semitransparentes, compostas por 30 desenhos de tela cheia (mesclagem normal, alfa pré-multiplicado) sobre um alvo 1920×1080, com pan e zoom animados (1× a 2,5×). Cada camada cobre o viewport inteiro (pior caso de preenchimento). **Cache de grupo:** as 28 primeiras camadas são pré-compostas uma vez em uma textura de 4096×4096 e, a cada quadro, desenham-se a textura em cache e as 2 camadas de cima. **Mipmaps:** cada camada recebe a cadeia completa de níveis de detalhe (+33% de memória).
+- **Dabs:** 200 dabs sintéticos por quadro, escritos por compute shader em uma camada (só escrita; sem leitura e mistura).
+- **Amostras:** 30 quadros de aquecimento descartados e 600 quadros medidos (nativo) ou 300 (web); três execuções nas configurações de 8 bits do nativo.
 
 ## 4. O que funcionou e o que não funcionou
 **Funcionou**
-- O mesmo código Rust com wgpu 30 criou o dispositivo, compilou os shaders WGSL (render e compute) e executou em DX12 e em Vulkan sem alteração.
-- O compute shader de preenchimento (30 × 4096² pixels) e o de stamping de dabs executaram sem erro.
-- Em Vulkan com 8 bits, a mediana de 7,1 ms e a média de 9,6 ms ficaram dentro do orçamento de 16,6 ms; a cauda (p95 e p99) é que passou.
+- Um único código Rust (biblioteca e binário) compilou e executou em DX12, em Vulkan e, como WASM, em Chrome e Firefox, sem alterações de shader (WGSL).
+- O cache de composição de grupo (desenho previsto na SPEC-004, FR-007) reduz o quadro de 17 a 26 ms para 2,6 a 11,6 ms em 8 bits.
+- Níveis de detalhe (mipmaps) reduziram o p95 do Vulkan de 17 a 18 ms para 15 ms, sem efeito mensurável no DX12.
 
 **Não funcionou / surpreendeu**
-- **O p95 ficou acima da meta em todos os casos de R-A completo.** O melhor (Vulkan, 8 bits) ficou em 18,4 ms.
-- **DX12 foi mais lento que Vulkan** nesta GPU e driver (p95 de 23,2 contra 18,4 ms com 8 bits), e teve caudas piores no cenário com dabs.
-- **16 bits (rgba16float) dobra a memória e o custo:** 3.840 MiB de camadas, 43,8 ms no DX12 e falha de alocação no Vulkan. Isso é relevante para a decisão de 16 bits em todas as plataformas (DEC-018, CR-A).
-- A cauda do tempo de quadro (máximos de 68 a 288 ms) pode ter causa externa ao wgpu (outros processos, memória compartilhada, energia); não foi isolada.
+- **Sem cache, o nativo não atinge 16,6 ms em R-A** nesta GPU integrada (Vulkan: 17,2 a 18,5 ms; DX12: 21,3 a 25,8 ms).
+- **O DX12 foi mais lento que o Vulkan** nesta GPU e neste driver.
+- **16 bits:** dobra a memória; em Vulkan, 30 camadas (3.840 MiB) falham por falta de memória, e com 20 camadas o pan e zoom ingênuo fica em 25,6 ms; no DX12, 41 ms. Com cache de grupo, o 16 bits fica entre 5,4 e 17,6 ms.
+- **O custo de reconstruir o cache (50 a 100 ms)** é maior que o orçamento de um quadro: editar uma camada coberta por um cache precisa de atualização por região suja, não de recomposição total.
+- **O Chrome mediu menos tempo que o nativo para o mesmo cenário** (10,5 contra 17,2 ms, mesma GPU e mesmo tamanho de viewport), inclusive no 16 bits (18,8 ms no Chrome contra 41 ms no DX12 nativo). A causa não foi isolada. As duas medições usam mecanismos diferentes de espera e não foram validadas contra timestamps de GPU; a diferença pode ser, em parte, de método, e não da GPU.
+- **Firefox:** o tempo medido deu cerca de 100 ms por quadro mesmo para uma cena minúscula (4 camadas de 1024²), o que indica que o aviso de término chega em um ritmo grosseiro; esses números foram descartados. O Firefox também só encontrou um adaptador de GPU com janela visível, não em modo sem janela.
+- A cauda do tempo de quadro (máximos de dezenas a centenas de ms em várias execuções) não foi isolada.
 
 ## 5. Recomendação
-1. **Não aprovar ADR-001 nem ADR-002 com base neste relatório.** O resultado é inconclusivo: falta a parte web, o hardware de referência (perfil mínimo da DEC-004) e a repetição das medidas.
-2. **Antes de concluir sobre o frame time**, medir o cenário que o design real usa (SPEC-004 e SPEC-006): composição por tiles visíveis, descarte de tiles fora da tela e cache de composição por grupo. A composição ingênua de 30 camadas em tela cheia é um limite pessimista, não o desenho do produto.
-3. **Repetir em pelo menos uma GPU dedicada** e em macOS (Metal), com várias execuções por configuração, para separar o efeito da GPU integrada.
-4. **Reavaliar o custo de memória do 16 bits** (DEC-018 e CR-A): em GPU integrada, 3.840 MiB de camadas já falha por memória em Vulkan. A opção de manter 16 bits em todas as plataformas depende de tiles residentes somente na área visível e de remoção agressiva (SPEC-006).
-5. **Executar a parte web** (WASM e WebGPU em Chrome e Firefox) e medir latência de entrada, o que depende deste harness compilar para `wasm32` (a base `cdylib` já existe).
-6. **ADRs a atualizar após as próximas rodadas:** ADR-001, ADR-002 e ADR-013. Este spike **não altera o status de nenhuma ADR**.
+1. **Manter o wgpu com WGSL como hipótese viável (ADR-001 e ADR-002)** e abrir a aprovação com a evidência desta seção, sem aprovar automaticamente: os critérios de WebGPU em Chrome e Firefox e de compute foram cumpridos; o de frame time só com cache de grupo.
+2. **Tratar o cache de composição de grupo e a atualização por região suja como requisitos de desempenho** da SPEC-004 (FR-007 e NFR-004), não como otimização opcional. Acrescentar à SPEC-004 uma meta de reconstrução parcial do cache.
+3. **Rever a DEC-018 e a CR-A (16 bits em todas as plataformas):** o 16 bits só atinge a meta com cache e com tiles residentes apenas na área visível, e não cabe em Vulkan em GPU integrada com 30 camadas cheias. Medir antes de aprovar a ADR-013, em uma GPU dedicada e no macOS (Metal).
+4. **Repetir a medição com timestamps de GPU** para fechar a diferença entre o nativo e o Chrome, e em uma GPU dedicada, antes de usar os números como metas de produto.
+5. **Liberar os spikes (b) e (e)**, que dependiam do (a): o harness e o executor de navegadores já funcionam.
+6. **ADRs a atualizar após revisão:** ADR-001, ADR-002 (evidência) e ADR-013 (custo de 16 bits). Este spike **não altera o status de nenhuma ADR**.
 
 ## 6. Riscos novos e perguntas abertas
-- **Risco novo:** frame time de 60 fps em R-A pode não ser atingível em GPU integrada com composição de 30 camadas em tela cheia; mitigação em estudo (tiles visíveis, cache de grupo).
+- **Risco novo:** a composição direta de muitas camadas em tela cheia não atinge 60 fps em GPU integrada; o produto depende de cache de grupo e de atualização por região suja (para o `risk-register`).
 - **Risco novo:** memória de R-A em 16 bits excede a memória utilizável de uma GPU integrada em Vulkan (para o `risk-register`).
-- **Pergunta:** o perfil mínimo da DEC-004 deve incluir GPU integrada como alvo de 60 fps em R-A, ou apenas como alvo degradado?
+- **Risco novo:** diferença de comportamento entre backends (DX12 mais lento que Vulkan nesta GPU) e entre o nativo e o navegador, ainda não explicada.
+- **Pergunta:** o perfil mínimo da DEC-004 deve ter GPU integrada como alvo de 60 fps em R-A completo, ou apenas com cache de grupo?
 - **Limites deste spike (não superar na leitura dos números):**
-  - Uma máquina, uma GPU integrada, uma execução por configuração; sem GPU dedicada e sem macOS.
-  - Cenário sintético; sem pincéis reais, sem tiles, sem modos de mesclagem além do normal.
-  - Latência de entrada, WebGPU e WASM não medidos.
-  - Medição de relógio de parede com `poll` bloqueante, sem timestamps de GPU.
+  - Uma máquina, uma GPU integrada; sem GPU dedicada e sem macOS (Metal).
+  - Cena sintética: sem pincéis reais, sem tiles, sem modos de mesclagem além do normal.
+  - Latência de entrada (mouse e caneta) **não foi medida**; a meta de input do plano não foi avaliada.
+  - Sem timestamps de GPU; a medição é de relógio de parede.
+  - Sem `wasm-opt`, sem compressão do pacote e sem medir tempo até a interação (TTI) da web.
+  - Firefox: só funcionalidade, sem tempos válidos.
+  - No cenário de cache, o cache é reconstruído apenas no início; a atualização incremental não foi implementada.
 
 ## 7. Anexos
-- Dados brutos: [results/](results/) (`ra-<backend>-<formato>.json`, `.err` e `run.log`).
-- Como reproduzir (a partir de `spikes/spike-a-rust-wgpu/harness`, com Rust instalado e `CARGO_TARGET_DIR` fora do OneDrive): `cargo build --release`; depois `spike-a --list` e `spike-a --backend vulkan --format rgba8 --layers 30 --size 4096 --frames 600`.
+- Dados brutos: [results/](results/) (`ra-*` e `v2-*` são execuções iniciais, parte delas contaminada por outras ferramentas em execução; **valem** `v3-*` e `v4-*` do nativo e `web-*`; `*.err` registra as falhas de memória e `run*.log` os códigos de saída).
+- Como reproduzir (a partir de `spikes/spike-a-rust-wgpu`, com Rust, Node e Chrome instalados e `CARGO_TARGET_DIR` fora do OneDrive): nativo, em `harness`, `cargo build --release` e `spike-a --list`, `spike-a --backend vulkan --format rgba8 --scenario all`; web, `web/build.sh`, depois em `web`, `npm install` e `node run.mjs chrome 30 4096 300 rgba8 all 0` (para o Firefox, `HEADED=1 node run.mjs firefox …`).

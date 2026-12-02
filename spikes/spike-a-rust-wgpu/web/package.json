@@ -1,0 +1,10 @@
+{
+  "name": "spike-a-web",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Spike (a), parte web: executor do harness WASM + WebGPU no Chrome e no Firefox. Experimento; nunca produção.",
+  "type": "module",
+  "dependencies": {
+    "puppeteer-core": "25.19.0"
+  }
+}

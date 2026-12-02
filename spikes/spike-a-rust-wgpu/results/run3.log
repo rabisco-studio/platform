@@ -1,0 +1,13 @@
+v3-vulkan-rgba8-r1 exit=0
+v3-dx12-rgba8-r1 exit=0
+v3-vulkan-rgba8-r2 exit=0
+v3-dx12-rgba8-r2 exit=0
+v3-vulkan-rgba8-r3 exit=0
+v3-dx12-rgba8-r3 exit=0
+v3-vulkan-rgba8-mips exit=0
+v3-dx12-rgba8-mips exit=0
+v3-dx12-rgba16f exit=0
+v3-dx12-rgba16f-mips exit=0
+v3-vulkan-rgba16f-20camadas exit=0
+v3-vulkan-rgba16f-30camadas exit=101
+done

@@ -1,0 +1,74 @@
+{
+  "chrome": {
+    "navegador": {
+      "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+      "gpu": true
+    },
+    "resultado": {
+      "adaptador": {
+        "backend": "BrowserWebGpu",
+        "driver": "",
+        "driver_info": "",
+        "nome": "",
+        "tipo": "Other"
+      },
+      "config": {
+        "camadas": 30,
+        "cenario": "all",
+        "dabs_por_quadro": 200,
+        "formato": "rgba8unorm",
+        "lado_px": 4096,
+        "mips": false,
+        "quadros": 300,
+        "viewport": [
+          1920,
+          1080
+        ]
+      },
+      "limites": {
+        "max_texture_dimension_2d": 16384
+      },
+      "memoria_cache_mib": 64,
+      "memoria_camadas_mib": 1920,
+      "reconstrucao_do_cache_ms": [
+        232,
+        108.70000004768372,
+        67.89999997615814,
+        51,
+        50,
+        50.10000002384186
+      ],
+      "resultados": {
+        "cache_de_grupo_e_2_camadas_vivas": {
+          "frames": 300,
+          "max_ms": 9,
+          "mean_ms": 4.574666666984558,
+          "p50_ms": 4.399999976158142,
+          "p95_ms": 5.899999976158142,
+          "p99_ms": 7
+        },
+        "pan_zoom": {
+          "frames": 300,
+          "max_ms": 14,
+          "mean_ms": 7.374333333174388,
+          "p50_ms": 6.899999976158142,
+          "p95_ms": 10.800000071525574,
+          "p99_ms": 11.800000071525574
+        },
+        "pan_zoom_e_dabs": {
+          "frames": 300,
+          "max_ms": 14.899999976158142,
+          "mean_ms": 7.953666667540868,
+          "p50_ms": 7.5,
+          "p95_ms": 11.299999952316284,
+          "p99_ms": 12.199999928474426
+        }
+      },
+      "tempo_alocar_e_preencher_s": 1.6832000000476837
+    },
+    "logs": [
+      "The powerPreference option is currently ignored when calling requestAdapter() on Windows. See https://crbug.com/369219127",
+      "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ]
+  }
+}

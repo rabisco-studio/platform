@@ -1,0 +1,54 @@
+{
+  "adaptador": {
+    "backend": "Dx12",
+    "driver": "31.0.101.4953",
+    "driver_info": "",
+    "nome": "Intel(R) Iris(R) Xe Graphics",
+    "tipo": "IntegratedGpu"
+  },
+  "config": {
+    "camadas": 30,
+    "cenario": "all",
+    "dabs_por_quadro": 200,
+    "formato": "rgba16float",
+    "lado_px": 4096,
+    "mips": true,
+    "quadros": 600,
+    "viewport": [
+      1920,
+      1080
+    ]
+  },
+  "limites": {
+    "max_texture_dimension_2d": 16384
+  },
+  "memoria_cache_mib": 128.0,
+  "memoria_camadas_mib": 5119.999923706055,
+  "resultados": {
+    "cache_de_grupo_e_2_camadas_vivas": {
+      "frames": 600,
+      "max_ms": 101.38210000000254,
+      "mean_ms": 4.6080814999999715,
+      "p50_ms": 3.6908000000039465,
+      "p95_ms": 9.459399999999732,
+      "p99_ms": 14.282099999996717
+    },
+    "pan_zoom": {
+      "frames": 600,
+      "max_ms": 340.3042000000023,
+      "mean_ms": 26.95620283333336,
+      "p50_ms": 21.47649999999885,
+      "p95_ms": 53.59220000000278,
+      "p99_ms": 94.95490000000063
+    },
+    "pan_zoom_e_dabs": {
+      "frames": 600,
+      "max_ms": 342.10469999999987,
+      "mean_ms": 25.509319666666826,
+      "p50_ms": 23.975699999995413,
+      "p95_ms": 35.68540000000212,
+      "p99_ms": 73.55110000000423
+    }
+  },
+  "tempo_alocar_e_preencher_s": 4.8638664
+}
