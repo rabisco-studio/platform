@@ -1,6 +1,6 @@
 # SPEC-001: Scene Graph — Representação do Documento
 
-**Status:** requirements:draft
+**Status:** requirements:approved
 **Área:** core
 **Release:** R1
 **Rigor:** anchored
