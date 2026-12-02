@@ -6,8 +6,8 @@ Todas as ADRs estão **Proposta** até aprovação formal (ver `docs/governance/
 
 | ADR | Título | Status | Resolvida por |
 |---|---|---|---|
-| [ADR-001](ADR-001-rust-core.md) | — Rust como linguagem do core | Proposta | Spike (a) |
-| [ADR-002](ADR-002-wgpu-rendering.md) | — wgpu para renderização | Proposta | Spike (a) |
+| [ADR-001](ADR-001-rust-core.md) | — Rust como linguagem do core | Aprovada | Spike (a) |
+| [ADR-002](ADR-002-wgpu-rendering.md) | — wgpu para renderização | Aprovada | Spike (a) |
 | [ADR-003](ADR-003-flutter-native-clients.md) | — Flutter para clientes nativos | Proposta | Spike (b) |
 | [ADR-004](ADR-004-react-web.md) | — React + WebAssembly para web | Proposta | Spike (e) |
 | [ADR-005](ADR-005-modular-monolith.md) | — Arquitetura modular para o backend | Proposta | Baixo risco |
