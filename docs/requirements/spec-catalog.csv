@@ -7,9 +7,9 @@ spec_id,slug,titulo,area,fase,release,rigor,estado
 006,raster-tiles-memory,Tiles e orçamento de memória,core,2,R1,anchored,escrita
 007,raster-selection,Seleção e transformação de regiões,core,2,R1,spec-first,escrita
 008,raster-masks-alpha,"Máscaras raster, transparência e máscaras de grupo",core,2,R1,spec-first,escrita
-009,vector-paths,"Paths, Bézier, preenchimentos e transformação",core,3,R1,spec-first,planejada
-010,vector-shapes,"Formas, contornos e operações booleanas",core,3,R1,spec-first,planejada
-011,vector-text,Texto vetorial editável,core,3,R1,spec-first,planejada
+009,vector-paths,"Paths, Bézier, preenchimentos e transformação",core,3,R1,spec-first,escrita
+010,vector-shapes,"Formas, contornos e operações booleanas",core,3,R1,spec-first,escrita
+011,vector-text,Texto vetorial editável,core,3,R1,spec-first,escrita
 012,rabisco-composition,"Composição híbrida: grupos, ordem, pranchetas, não destrutivo, vetor para raster",core,4,R1,anchored,planejada
 013,import-export,"Importação e exportação (PNG, JPEG, WebP, ORA, SVG, PDF)",core,4,R1,anchored,planejada
 014,basic-filters,Filtros e ajustes básicos,core,4,R1,spec-first,planejada

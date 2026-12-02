@@ -14,9 +14,9 @@ Roteador das 37 specs do plano: **uma linha por spec** e os links para os docume
 | SPEC-006 | Tiles e orçamento de memória das camadas raster | [requirements](006-raster-tiles-memory/requirements.md) · [design](006-raster-tiles-memory/design.md) · [tasks](006-raster-tiles-memory/tasks.md) |
 | SPEC-007 | Seleção e transformação de regiões | [requirements](007-raster-selection/requirements.md) · [design](007-raster-selection/design.md) · [tasks](007-raster-selection/tasks.md) |
 | SPEC-008 | Máscaras raster, transparência e máscaras de grupo | [requirements](008-raster-masks-alpha/requirements.md) · [design](008-raster-masks-alpha/design.md) · [tasks](008-raster-masks-alpha/tasks.md) |
-| SPEC-009 | Paths vetoriais: Bézier, preenchimentos e transformação | — |
-| SPEC-010 | Formas geométricas, contornos e operações booleanas | — |
-| SPEC-011 | Texto vetorial editável | — |
+| SPEC-009 | Paths vetoriais: Bézier, preenchimentos e transformação | [requirements](009-vector-paths/requirements.md) · [design](009-vector-paths/design.md) · [tasks](009-vector-paths/tasks.md) |
+| SPEC-010 | Formas geométricas, contornos e operações booleanas | [requirements](010-vector-shapes/requirements.md) · [design](010-vector-shapes/design.md) · [tasks](010-vector-shapes/tasks.md) |
+| SPEC-011 | Texto vetorial editável | [requirements](011-vector-text/requirements.md) · [design](011-vector-text/design.md) · [tasks](011-vector-text/tasks.md) |
 | SPEC-012 | Composição híbrida: grupos, ordem, pranchetas, edição não destrutiva e conversão de vetor para raster | — |
 | SPEC-013 | Importação e exportação de PNG, JPEG, WebP, ORA, SVG e PDF | — |
 | SPEC-014 | Filtros e ajustes básicos | — |

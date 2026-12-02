@@ -7,14 +7,14 @@ Gerado a partir de `requirements-catalog.csv`, `spec-catalog.csv` e das specs es
 ## Resumo
 
 - Requisitos catalogados: **132** (81 RF + 51 RNF)
-- Specs no plano: **37**; escritas: **10**; planejadas: **27**
-- Requisitos com cobertura em spec escrita: **47** de 132
+- Specs no plano: **37**; escritas: **13**; planejadas: **24**
+- Requisitos com cobertura em spec escrita: **54** de 132
 
 ## Por release
 
 | Release | Requisitos | Cobertos por spec escrita | Specs no plano | Specs escritas |
 |---|---|---|---|---|
-| R1 | 78 | 46 | 17 | 10 |
+| R1 | 78 | 53 | 17 | 13 |
 | R2 | 32 | 1 | 5 | 0 |
 | R3 | 10 | 0 | 3 | 0 |
 | R4 | 10 | 0 | 5 | 0 |
@@ -32,9 +32,9 @@ Gerado a partir de `requirements-catalog.csv`, `spec-catalog.csv` e das specs es
 | SPEC-006 | Tiles e orçamento de memória | 2 | R1 | anchored | escrita | requirements:draft | 10 | 12 | 40 |
 | SPEC-007 | Seleção e transformação de regiões | 2 | R1 | spec-first | escrita | requirements:draft | 7 | 9 | 30 |
 | SPEC-008 | Máscaras raster, transparência e máscaras de grupo | 2 | R1 | spec-first | escrita | requirements:draft | 7 | 7 | 23 |
-| SPEC-009 | Paths, Bézier, preenchimentos e transformação | 3 | R1 | spec-first | planejada | - | - | - | - |
-| SPEC-010 | Formas, contornos e operações booleanas | 3 | R1 | spec-first | planejada | - | - | - | - |
-| SPEC-011 | Texto vetorial editável | 3 | R1 | spec-first | planejada | - | - | - | - |
+| SPEC-009 | Paths, Bézier, preenchimentos e transformação | 3 | R1 | spec-first | escrita | requirements:draft | 7 | 8 | 28 |
+| SPEC-010 | Formas, contornos e operações booleanas | 3 | R1 | spec-first | escrita | requirements:draft | 6 | 6 | 20 |
+| SPEC-011 | Texto vetorial editável | 3 | R1 | spec-first | escrita | requirements:draft | 6 | 7 | 24 |
 | SPEC-012 | Composição híbrida: grupos, ordem, pranchetas, não destrutivo, vetor para raster | 4 | R1 | anchored | planejada | - | - | - | - |
 | SPEC-013 | Importação e exportação | 4 | R1 | anchored | planejada | - | - | - | - |
 | SPEC-014 | Filtros e ajustes básicos | 4 | R1 | spec-first | planejada | - | - | - | - |
@@ -66,10 +66,6 @@ Gerado a partir de `requirements-catalog.csv`, `spec-catalog.csv` e das specs es
 
 | Requisito | Spec dona | Descrição |
 |---|---|---|
-| RF-04.2 | SPEC-009 | Ferramenta Pen com curvas Bézier |
-| RF-04.3 | SPEC-010 | Formas geométricas |
-| RF-04.4 | SPEC-009 | Edição de pontos de controle |
-| RF-04.9 | SPEC-009 | Transformação de objetos |
 | RF-05.8 | SPEC-012 | Múltiplas pranchetas |
 | RF-07.1 | SPEC-013 | Exportar PNG, JPEG e WebP (TIFF no R5) |
 | RF-07.2 | SPEC-013 | Exportar SVG (PDF como Should; ORA como Should) |

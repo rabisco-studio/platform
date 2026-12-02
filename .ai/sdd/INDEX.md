@@ -14,9 +14,9 @@ Fonte: `docs/requirements/spec-catalog.csv` e arquivos `.status`. Este índice �
 | [SPEC-006](specs/006-raster-tiles-memory/requirements.md) | Tiles e orçamento de memória | R1 | 2 | anchored | escrita | requirements:draft |
 | [SPEC-007](specs/007-raster-selection/requirements.md) | Seleção e transformação de regiões | R1 | 2 | spec-first | escrita | requirements:draft |
 | [SPEC-008](specs/008-raster-masks-alpha/requirements.md) | Máscaras raster, transparência e máscaras de grupo | R1 | 2 | spec-first | escrita | requirements:draft |
-| SPEC-009 | Paths, Bézier, preenchimentos e transformação | R1 | 3 | spec-first | planejada | não iniciada |
-| SPEC-010 | Formas, contornos e operações booleanas | R1 | 3 | spec-first | planejada | não iniciada |
-| SPEC-011 | Texto vetorial editável | R1 | 3 | spec-first | planejada | não iniciada |
+| [SPEC-009](specs/009-vector-paths/requirements.md) | Paths, Bézier, preenchimentos e transformação | R1 | 3 | spec-first | escrita | requirements:draft |
+| [SPEC-010](specs/010-vector-shapes/requirements.md) | Formas, contornos e operações booleanas | R1 | 3 | spec-first | escrita | requirements:draft |
+| [SPEC-011](specs/011-vector-text/requirements.md) | Texto vetorial editável | R1 | 3 | spec-first | escrita | requirements:draft |
 | SPEC-012 | Composição híbrida: grupos, ordem, pranchetas, não destrutivo, vetor para raster | R1 | 4 | anchored | planejada | não iniciada |
 | SPEC-013 | Importação e exportação | R1 | 4 | anchored | planejada | não iniciada |
 | SPEC-014 | Filtros e ajustes básicos | R1 | 4 | spec-first | planejada | não iniciada |
