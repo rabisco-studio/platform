@@ -76,6 +76,7 @@ class SummaryTests(unittest.TestCase):
         self.assertIn('docs/README.md: não cita docs/adr/adr-summary.md', out)
 
     def test_new_spec_fills_the_summary_row(self):
+        support.plan_spec(self.root, '090', 'amostra-backend', 'Amostra de backend', 'backend', 5, 'R2', 'anchored')
         r = subprocess.run([sys.executable, str(self.root / 'tools/sdd/new_spec.py'), '090'], cwd=str(self.root),
                            capture_output=True, text=True, encoding='utf-8')
         self.assertEqual(r.returncode, 0, r.stderr)

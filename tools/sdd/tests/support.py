@@ -49,6 +49,16 @@ def plan_spec(root, nnn, slug, titulo, area, fase, release, rigor, req_ids=()):
     for rid in req_ids:
         _append_line(root / 'docs/requirements/requirements-catalog.csv',
                      f'{rid},RF,Teste,Requisito de teste,Must,{release},SPEC-{nnn},,teste')
+    summary = root / '.ai/sdd/specs/spec-summary.md'
+    text = summary.read_text(encoding='utf-8')
+    nl = '
+' if '
+' in text else '
+'
+    lines = text.split(nl)
+    last = max(i for i, ln in enumerate(lines) if ln.startswith('| SPEC-'))
+    lines.insert(last + 1, f'| SPEC-{nnn} | {titulo} | — |')
+    summary.write_text(nl.join(lines), encoding='utf-8', newline='')
     subprocess.run([sys.executable, str(root / 'tools/sdd/generate.py')], cwd=str(root), check=True,
                    capture_output=True, text=True, encoding='utf-8')
 

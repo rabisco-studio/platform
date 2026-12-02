@@ -31,6 +31,8 @@ class CreateTests(unittest.TestCase):
     def setUp(self):
         self.tmp, self.root = support.copy_repo()
         self.addCleanup(self.tmp.cleanup)
+        support.plan_spec(self.root, '090', 'amostra-backend', 'Amostra de backend', 'backend', 5, 'R2', 'anchored', ['RF-90.1'])
+        support.plan_spec(self.root, '091', 'amostra-contratos', 'Amostra de contratos (ADR-008, ADR-009)', 'contracts', 5, 'R2', 'anchored', ['RF-91.1'])
 
     def run_tool(self, script, *args):
         return subprocess.run([sys.executable, str(self.root / 'tools/sdd' / script), *args], cwd=str(self.root),
