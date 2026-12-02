@@ -64,7 +64,7 @@ As dependências detalhadas, no nível de tarefa, estão em cada `tasks.md` e s�
 |---|---|---|---|
 | Windows | Fase 0 | Fase 4 | R1 |
 | macOS | Fase 0 | Fase 4 | R1 |
-| Linux | Fase 0 | Fase 4 (melhor esforço, DEC-011) | R1 |
+| Linux | Fase 0 | Fase 4 (Tier 1, DEC-011) | R1 |
 | iPadOS | Fase 0 (cross-compile) | Fase 7 | R4 |
 | Android | Fase 0 (cross-compile) | Fase 7 | R4 |
 | Web (WASM) | Fase 0 (spikes a/e) | Fase 7 | R4 |

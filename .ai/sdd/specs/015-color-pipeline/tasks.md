@@ -10,7 +10,7 @@
 
 - [ ] `requirements:approved` em main.
 - [ ] `design:approved` em main.
-- [ ] Q-001 respondida pelo arquiteto de core e refletida na ADR-013.
+- [ ] Q-001 respondida pelo PO em 2026-12-02; ADR-013 atualizada.
 - [ ] Spike (d) revisado por pessoa diferente do autor.
 - [ ] Contratos afetados revisados pelos donos.
 

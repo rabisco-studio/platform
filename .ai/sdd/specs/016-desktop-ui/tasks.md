@@ -139,7 +139,7 @@
 **Dependências:** T-001
 **Checklist:**
 - [ ] Build para Windows e macOS no CI
-- [ ] Build de Linux em melhor esforço
+- [ ] Build de Linux, com o mesmo critério das demais plataformas Tier 1
 **AC:** Builds verdes nas plataformas Tier 1.
 **Arquivos:** `clients/desktop/README.md`
 **Verificação:** `flutter build windows`

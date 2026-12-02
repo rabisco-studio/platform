@@ -33,7 +33,7 @@ Esta spec define a estrutura de dados que representa um documento gráfico híbr
 
 | Tier | Plataformas | Release |
 |------|-------------|---------|
-| 1    | Windows, macOS (Linux melhor esforço) | R1 |
+| 1    | Windows, macOS, Linux | R1 |
 | 2    | iPadOS, Android tablets | R4 |
 | 3    | Smartphones, Web | R4 |
 

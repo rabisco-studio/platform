@@ -37,35 +37,35 @@ class CreateTests(unittest.TestCase):
                               capture_output=True, text=True, encoding='utf-8')
 
     def test_creates_spec_that_passes_verify(self):
-        r = self.run_tool('new_spec.py', '018')
+        r = self.run_tool('new_spec.py', '090')
         self.assertEqual(r.returncode, 0, r.stderr)
-        folder = self.root / '.ai/sdd/specs/018-identity'
+        folder = self.root / '.ai/sdd/specs/090-amostra-backend'
         self.assertEqual((folder / '.status').read_text(encoding='utf-8'), 'requirements:draft\n')
         req = (folder / 'requirements.md').read_text(encoding='utf-8')
         for field in ('**Área:** backend', '**Release:** R2', '**Rigor:** anchored', '**ADRs:** nenhuma', '**Depende de:**'):
             self.assertIn(field, req)
-        self.assertIn('RF-01.1', req)
+        self.assertIn('RF-90.1', req)
         for doc in ('design.md', 'tasks.md'):
             self.assertIn('rascunho antecipado; não vinculante', (folder / doc).read_text(encoding='utf-8'))
-        self.assertIn('018,identity,Identidade e autenticação,backend,5,R2,anchored,escrita',
+        self.assertIn('090,amostra-backend,Amostra de backend,backend,5,R2,anchored,escrita',
                       (self.root / 'docs/requirements/spec-catalog.csv').read_text(encoding='utf-8'))
         # equivalente ao `make verify`: gerador + sdd-check (também --strict)
         self.assertEqual(self.run_tool('generate.py').returncode, 0)
         chk = self.run_tool('sdd_check.py', '--strict')
         self.assertEqual(chk.returncode, 0, chk.stdout)
         self.assertIn('0 erro(s), 0 aviso(s)', chk.stdout)
-        self.assertIn('SPEC-018', (self.root / '.ai/sdd/INDEX.md').read_text(encoding='utf-8'))
+        self.assertIn('SPEC-090', (self.root / '.ai/sdd/INDEX.md').read_text(encoding='utf-8'))
 
     def test_adrs_come_from_catalog_title(self):
-        self.assertEqual(self.run_tool('new_spec.py', '021').returncode, 0)
-        req = (self.root / '.ai/sdd/specs/021-sync-protocol/requirements.md').read_text(encoding='utf-8')
+        self.assertEqual(self.run_tool('new_spec.py', '091').returncode, 0)
+        req = (self.root / '.ai/sdd/specs/091-amostra-contratos/requirements.md').read_text(encoding='utf-8')
         self.assertIn('**ADRs:** ADR-008, ADR-009', req)
         self.assertIn('**Tags:** contract', req)
 
     def test_refuses_existing_folder_without_changes(self):
-        (self.root / '.ai/sdd/specs/018-identity').mkdir()
+        (self.root / '.ai/sdd/specs/090-amostra-backend').mkdir()
         before = (self.root / 'docs/requirements/spec-catalog.csv').read_text(encoding='utf-8')
-        r = self.run_tool('new_spec.py', '018')
+        r = self.run_tool('new_spec.py', '090')
         self.assertEqual(r.returncode, 1)
         self.assertIn('já existe', r.stderr)
         self.assertEqual(before, (self.root / 'docs/requirements/spec-catalog.csv').read_text(encoding='utf-8'))
@@ -76,8 +76,8 @@ class CreateTests(unittest.TestCase):
         self.assertEqual(self.run_tool('new_spec.py').returncode, 2)
 
     def test_second_run_is_refused(self):
-        self.assertEqual(self.run_tool('new_spec.py', '018').returncode, 0)
-        self.assertEqual(self.run_tool('new_spec.py', '018').returncode, 1)
+        self.assertEqual(self.run_tool('new_spec.py', '090').returncode, 0)
+        self.assertEqual(self.run_tool('new_spec.py', '090').returncode, 1)
 
 
 if __name__ == '__main__':

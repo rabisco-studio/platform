@@ -118,7 +118,7 @@ O sistema DEVE sustentar a carga da etapa vigente (a definir com o PO) com p95 d
 
 ## 10. Implementation FAQ
 
-- **Q-001 (aberta):** Qual o provedor de nuvem e a região principal dos dados (DEC-005 e pergunta de produto nº 5)? O padrão recomendado é adiar o provedor e manter a aplicação agnóstica (S3-compatível), com região na UE e, havendo público no Brasil, outra região no Brasil. **Impacto:** residência de dados, custos e termos de uso. **Quem responde:** PO e arquiteto. Bloqueia `design:approved`.
+- **Q-001:** Qual a região principal dos dados? **R:** Respondida pelo PO em 2026-12-02: região na UE e, havendo público no Brasil, outra região no Brasil, por workspace. O provedor de nuvem (DEC-005) continua adiado: a aplicação permanece agnóstica (S3-compatível).
 - **Q-002:** E o login e as permissões? **R:** Identidade e autorização são da SPEC-018; esta spec fornece a base (TLS, auditoria, observabilidade).
 
 ## 11. Métricas de Sucesso

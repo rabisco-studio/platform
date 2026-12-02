@@ -111,7 +111,7 @@ Senhas e tokens NÃO DEVEM aparecer em logs, traces ou auditoria.
 
 ## 10. Implementation FAQ
 
-- **Q-001 (aberta):** As políticas das lojas permitem oferecer só e-mail e senha em iOS? A Apple exige oferecer login com Apple quando há login de terceiros (DEC-006); a pesquisa ocorre antes do design. **Impacto:** F4. **Quem responde:** TL backend.
+- **Q-001:** Como tratar o login externo nas lojas? **R:** Respondida pelo PO em 2026-12-02: oferecer e-mail, Google e Apple (RF-01.3). A pesquisa das exigências das lojas (DEC-006) continua obrigatória antes do `design:approved`.
 - **Q-002:** O usuário pode usar o app sem conta? **R:** Sim; a conta só é necessária para a nuvem.
 
 ## 11. Métricas de Sucesso

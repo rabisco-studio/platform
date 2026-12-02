@@ -113,7 +113,7 @@ A suíte de convergência DEVE passar com 100% dos vetores de `contracts/conform
 
 ## 10. Implementation FAQ
 
-- **Q-001 (aberta):** O envelope atual de operação tem o campo de referências de blobs e o `server_seq`? Se faltarem, abre-se uma Change Request em `contracts/document-format/operation.json` (classe C3) antes do formato v1.0.0. **Impacto:** SPEC-003 e SPEC-002. **Quem responde:** arquiteto de contratos. Bloqueia `design:approved`.
+- **Q-001:** O envelope de operação precisa dos campos de referências de blobs e de `server_seq`? **R:** Respondida pelo PO em 2026-12-02: sim, ajustar o contrato agora por Change Request em `contracts/document-format/operation.json` (classe C3), antes do formato v1.0.0.
 - **Q-002:** Como o cliente sabe que o servidor ordenou? **R:** Pelo `server_seq` devolvido na confirmação; o cliente guarda o cursor.
 
 ## 11. Métricas de Sucesso

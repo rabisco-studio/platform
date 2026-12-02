@@ -10,7 +10,7 @@
 
 - [ ] `requirements:approved` em main.
 - [ ] `design:approved` em main.
-- [ ] Q-001 respondida pelo arquiteto.
+- [ ] Q-001 respondida pelo PO em 2026-12-02.
 - [ ] SPEC-018 e SPEC-022 com `design:approved`.
 
 ## Cobertura FR/NFR → Tarefas

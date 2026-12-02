@@ -34,7 +34,7 @@ Esta spec define o ciclo de vida dos tiles na memória: como o raster é dividid
 
 | Plataforma | Orçamento de cache (hipótese) | Dispositivo de referência |
 |-----------|-------------------------------|--------------------------|
-| Desktop (Windows, macOS; Linux melhor esforço) | 512 MiB de cache de leitura e total de trabalho ≤ 1,5 GB em R-A | Desktop e notebook de referência (DEC-004, aberta) |
+| Desktop (Windows, macOS, Linux) | 512 MiB de cache de leitura e total de trabalho ≤ 1,5 GB em R-A | Desktop e notebook de referência (DEC-004, aberta) |
 | Tablets (R4) | 256 MiB | Tablet de referência (DEC-004, aberta) |
 | Web e smartphones (R4) | 128 MiB | A definir |
 
@@ -125,6 +125,7 @@ Em 10.000 ciclos de pintura, remoção forçada e releitura, 0 tiles modificados
 - **D-002:** A política de remoção é LRU com exclusão de tiles sujos, visíveis ou fixados.
 - **D-003:** O render consome tiles por uma interface `TileSource` (SPEC-004), implementada pelo cache desta spec sobre o `TileStore` da SPEC-001.
 - **D-004:** A remoção sob pressão do sistema operacional é "Should" no R1 porque os sinais variam entre plataformas; no desktop o limite fixo basta.
+- **D-006:** Por decisão do PO (SPEC-015 D-003), os tiles são armazenados em 16 bits por canal em todas as plataformas (512 KiB por tile); os orçamentos desta spec contam bytes e passam a refletir esse tamanho.
 - **D-005:** O hash é calculado ao consolidar o tile, não por dab, para manter o custo da pintura (BLAKE3 cerca de 1 GB/s ou mais por núcleo, a medir).
 
 ## 10. Implementation FAQ

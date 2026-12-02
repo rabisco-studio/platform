@@ -88,7 +88,7 @@ Pintar na máscara DEVE ter a mesma latência da pintura em camada (entrada até
 
 - A máscara é um atributo do nó, não um nó da árvore (SPEC-001 FR-001).
 - Todo conteúdo de máscara é tile e passa pelo commit atômico (P-02, P-04).
-- Mudança no formato dos tiles de máscara exige Change Request (ver Q-001).
+- Mudança no formato dos tiles de máscara exige Change Request.
 
 ## 9. Decisões de Produto
 
@@ -98,7 +98,7 @@ Pintar na máscara DEVE ter a mesma latência da pintura em camada (entrada até
 
 ## 10. Implementation FAQ
 
-- **Q-001 (aberta):** Qual é o formato dos tiles de uma máscara: RGBA como as camadas (reuso do contrato) ou um canal único (R8 ou R16)? O canal único usa um quarto da memória e do disco, mas exige uma variante no contrato de tile (`contracts/document-format/tile.json`, SPEC-001 e SPEC-002). **Recomendação:** canal único, via Change Request antes da aprovação do formato v1.0.0. **Impacto:** SPEC-001, SPEC-002, SPEC-006. **Quem responde:** arquiteto de core. Bloqueia `requirements:approved`.
+- **Q-001:** Qual é o formato dos tiles de uma máscara? **R:** Respondida pelo PO em 2026-12-02: o mesmo formato RGBA das camadas, sem variante no contrato, aceitando o custo maior de memória e disco; a otimização para canal único pode ser reavaliada por Change Request antes do formato v1.0.0.
 - **Q-002:** O que acontece com uma máscara quando a camada é transformada? **R:** Se vinculada, a máscara acompanha a transformação; se não, fica no lugar (FR-007).
 
 ## 11. Métricas de Sucesso
@@ -110,7 +110,7 @@ Pintar na máscara DEVE ter a mesma latência da pintura em camada (entrada até
 
 | Risco | Probabilidade | Impacto | Mitigação |
 |-------|--------------|---------|-----------|
-| Custo de memória das máscaras em RGBA | Alta | Médio | Q-001: canal único |
+| Custo de memória das máscaras em RGBA | Alta | Médio | Orçamento da SPEC-006; reavaliar o canal único antes do v1.0.0 |
 | Composição mais lenta com muitas máscaras | Média | Médio | Cache de grupo (SPEC-004 FR-007) |
 
 ## 13. Exemplos Concretos

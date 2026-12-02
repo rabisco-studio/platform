@@ -77,7 +77,7 @@ Faixas de largura e painéis recolhíveis.
 Fluxo curto, repetível e desativável.
 
 ### TD-008 — Build por plataforma
-Pipelines separados; Linux em melhor esforço.
+Pipelines separados por plataforma, incluindo Linux (Tier 1).
 
 ## 9. Riscos de design
 

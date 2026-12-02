@@ -38,7 +38,7 @@ Esta spec define o crate `render-engine`: o contexto de GPU (`GpuContext`), a co
 |-----------|-----------------|--------------------------|
 | Windows | DX12 (principal), Vulkan | Desktop e notebook de referência (DEC-004, aberta) |
 | macOS | Metal | Notebook de referência (DEC-004, aberta) |
-| Linux (melhor esforço, DEC-011) | Vulkan | Sem dispositivo de referência |
+| Linux (Tier 1, DEC-011) | Vulkan | Dispositivo de referência a definir (DEC-004, aberta) |
 | Tablets, smartphones e web | Metal, Vulkan, WebGPU | Fora do R1 |
 
 Documento de referência: **R-A** (4096×4096, 30 camadas RGBA8) e **R-B** (8192×8192, 10 camadas RGBA8).
@@ -149,7 +149,7 @@ O custo de um quadro com uma região suja pequena (um traço) DEVE ser proporcio
 
 ## 10. Implementation FAQ
 
-- **Q-001 (aberta):** Qual o formato intermediário da composição em documentos de 16 bits? `Rgba16Float` cobre todas as GPUs previstas, mas tem só 11 bits de precisão na mantissa, o que não representa exatamente todos os valores de 16 bits inteiros. `Rgba16Unorm` é exato, mas depende de uma feature opcional do wgpu que não existe no WebGPU. **Recomendação:** `Rgba16Float` na exibição (diferença imperceptível) e caminho de referência em CPU para exportação de 16 bits sem perda. **Impacto:** ADR-002 e ADR-013; SPEC-013 (exportação). **Quem responde:** arquiteto de core, com o resultado do spike (a). Bloqueia `design:approved`.
+- **Q-001:** Qual o formato intermediário da composição em documentos de 16 bits? **R:** Respondida pelo PO em 2026-12-02: `Rgba16Float` na exibição (diferença imperceptível) e caminho de referência em CPU para a exportação exata de 16 bits. Como os tiles passam a ser 16 bits em todas as plataformas (SPEC-015 D-003), o formato vale para todos os documentos; a medição no spike (a) confirma o desempenho.
 - **Q-002:** Onde fica o cache de composição por grupo? **R:** No `render-engine`, como textura intermediária; a invalidação vem do rastreamento de regiões sujas (FR-007).
 - **Q-003:** O render deve funcionar sem GPU? **R:** Não no R1. O caminho em CPU existe só como referência de teste (SPEC-015 T-003), não como modo de exibição.
 - **Q-004:** Como o render sabe que um tile mudou? **R:** Cada `TileRef` tem hash de conteúdo; mudança de hash invalida a região (SPEC-001 FR-005).

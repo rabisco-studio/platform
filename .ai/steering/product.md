@@ -70,7 +70,7 @@ Plataforma profissional de criação visual híbrida que integra pintura raster 
 | R5 | Pro | 8 | Plugins, ferramentas avançadas, PSD e CMYK |
 
 **Plataformas:**
-- Tier 1 (R1): Windows e macOS, com Linux em melhor esforço.
+- Tier 1 (R1): Windows, macOS e Linux (DEC-011, decidida em 2026-12-02).
 - Tier 2 (R4): iPadOS e tablets Android.
 - Tier 3 (R4): smartphones e web.
 
@@ -108,7 +108,7 @@ A definir antes do R2. Até lá, apenas quotas de armazenamento. Opções a aval
 
 | # | Pergunta | Padrão recomendado | Impacto |
 |---|----------|-------------------|---------|
-| 1 | Quais plataformas no R1? | Windows e macOS (Linux em melhor esforço) | Foco dos spikes e do CI |
+| 1 | Quais plataformas no R1? | Windows, macOS e Linux (DEC-011) | Foco dos spikes e do CI |
 | 2 | A web é prioridade de lançamento? | Não: entra no R4 | Libera a Fase 1 para o core |
 | 3 | Política sobre uso do conteúdo para IA | Nunca usar para treino; acesso humano só com consentimento, suporte ou obrigação legal | Termos de uso e ADR-018 |
 | 4 | Modelo de negócio e planos | Decidir antes do R2; até lá só quotas | Módulo Billing |

@@ -31,7 +31,7 @@ Esta spec define o suporte a CMYK no R5. O espaço de trabalho continua RGB (ADR
 
 | Plataforma | Comportamento | Dispositivo de referência |
 |-----------|---------------|--------------------------|
-| Desktop (Windows, macOS; Linux melhor esforço) | Recurso do editor desktop | Desktop e notebook de referência (DEC-004, aberta) |
+| Desktop (Windows, macOS, Linux) | Recurso do editor desktop | Desktop e notebook de referência (DEC-004, aberta) |
 
 ## 5. User Stories
 
@@ -87,7 +87,7 @@ A conversão RGB para CMYK e de volta DEVE concordar com a referência do `lcms2
 
 ## 10. Implementation FAQ
 
-- **Q-001 (aberta):** O R5 precisa de um documento nativamente CMYK (canais C, M, Y, K nos tiles)? Isso mudaria o formato de pixel e o formato `.rbsc` (SPEC-001, SPEC-002, SPEC-006, SPEC-015) e exigiria nova ADR. **Opções:** (a) prova de cor e exportação em CMYK a partir de um documento RGB; (b) documento CMYK nativo. **Recomendação:** (a). **Impacto:** formato, memória e todos os pincéis e filtros. **Quem responde:** PO e arquiteto de core. Bloqueia `requirements:approved`.
+- **Q-001:** O R5 precisa de documento nativamente CMYK? **R:** Respondida pelo PO em 2026-12-02: não; prova de cor e exportação em CMYK a partir de documento RGB (opção a). O formato não muda.
 
 ## 11. Métricas de Sucesso
 

@@ -9,7 +9,7 @@ As UIs são **finas**: o `application core` em Rust expõe estado de ferramentas
 ### Plataformas
 - Tier 1 (R1): Windows e macOS.
 - Tier 2 (R4): iPadOS e tablets Android.
-- Linux: melhor esforço.
+- Linux: Tier 1 (DEC-011).
 
 ### Ponte com o core
 - `flutter_rust_bridge` — a confirmar no spike (b).

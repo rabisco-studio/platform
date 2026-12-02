@@ -76,13 +76,13 @@ class SummaryTests(unittest.TestCase):
         self.assertIn('docs/README.md: não cita docs/adr/adr-summary.md', out)
 
     def test_new_spec_fills_the_summary_row(self):
-        r = subprocess.run([sys.executable, str(self.root / 'tools/sdd/new_spec.py'), '018'], cwd=str(self.root),
+        r = subprocess.run([sys.executable, str(self.root / 'tools/sdd/new_spec.py'), '090'], cwd=str(self.root),
                            capture_output=True, text=True, encoding='utf-8')
         self.assertEqual(r.returncode, 0, r.stderr)
         self.assertNotIn('AVISO', r.stderr)
-        row = re.search(r'^\| SPEC-018 \|.*$', (self.root / SPEC_SUMMARY).read_text(encoding='utf-8'), flags=re.M).group(0)
-        self.assertIn('[requirements](018-identity/requirements.md)', row)
-        self.assertIn('[tasks](018-identity/tasks.md)', row)
+        row = re.search(r'^\| SPEC-090 \|.*$', (self.root / SPEC_SUMMARY).read_text(encoding='utf-8'), flags=re.M).group(0)
+        self.assertIn('[requirements](090-amostra-backend/requirements.md)', row)
+        self.assertIn('[tasks](090-amostra-backend/tasks.md)', row)
         code, out = self.check()
         self.assertEqual(code, 0, out)
 

@@ -10,7 +10,7 @@
 
 - [ ] `requirements:approved` em main.
 - [ ] `design:approved` em main.
-- [ ] Q-001 respondida pelo arquiteto de core, com o resultado do spike (a).
+- [ ] Q-001 respondida pelo PO em 2026-12-02; desempenho confirmado no spike (a).
 - [ ] Spike (a) concluído e revisado; dispositivos de referência definidos (DEC-004).
 - [ ] ADR-002 aprovada.
 

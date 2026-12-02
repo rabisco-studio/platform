@@ -92,7 +92,7 @@ Nenhum texto da interface DEVE estar fixo no código (verificado por lint de cad
 
 ## 10. Implementation FAQ
 
-- **Q-001 (aberta):** Quais idiomas no lançamento do R4? O padrão recomendado é português (Brasil), inglês e espanhol, com a infraestrutura pronta para novos idiomas. **Impacto:** custo de tradução e de revisão. **Quem responde:** PO.
+- **Q-001:** Quais idiomas no lançamento do R4? **R:** Respondida pelo PO em 2026-12-02: português (Brasil), inglês e espanhol.
 - **Q-002:** O texto da arte é traduzido? **R:** Não; é conteúdo do usuário.
 
 ## 11. Métricas de Sucesso

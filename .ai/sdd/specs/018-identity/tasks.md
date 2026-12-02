@@ -10,7 +10,7 @@
 
 - [ ] `requirements:approved` em main.
 - [ ] `design:approved` em main.
-- [ ] DEC-006 decidida.
+- [ ] DEC-006: pesquisa das políticas das lojas concluída antes do design (o PO decidiu oferecer os três logins em 2026-12-02).
 - [ ] SPEC-022 com `design:approved`.
 
 ## Cobertura FR/NFR → Tarefas

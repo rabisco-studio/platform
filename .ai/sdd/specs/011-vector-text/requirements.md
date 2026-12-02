@@ -90,7 +90,7 @@ Digitar em um bloco de 1.000 caracteres DEVE atualizar a tela dentro do frame ti
 
 ## 10. Implementation FAQ
 
-- **Q-001 (aberta):** Como o texto é representado na cena? A SPEC-001 FR-006 lista as formas `path`, `rect`, `ellipse` e `polygon`, sem texto. Duas opções: (a) novo tipo de forma `text` no contrato `scene.json` (Change Request antes do formato v1.0.0), preservando a editabilidade; (b) converter o texto em caminhos desde a criação, o que perde a edição. **Recomendação:** (a). **Impacto:** SPEC-001 FR-006, SPEC-002 (assets de fonte), SPEC-013 (SVG). **Quem responde:** arquiteto de core. Bloqueia `requirements:approved`.
+- **Q-001:** Como o texto é representado na cena? **R:** Respondida pelo PO em 2026-12-02: novo tipo de forma `text` no contrato `scene.json`, mantendo o texto editável após salvar e reabrir. Exige Change Request (classe C3) antes do formato v1.0.0, com impacto nas SPEC-001 FR-006, SPEC-002 (fontes em assets) e SPEC-013 (SVG).
 - **Q-002:** Texto com fonte ausente no sistema? **R:** Usa a fonte embutida, ou a de reserva com aviso (FR-004).
 
 ## 11. Métricas de Sucesso

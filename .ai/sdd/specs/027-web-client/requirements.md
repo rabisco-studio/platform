@@ -104,7 +104,7 @@ A latência adicional da interface web à caneta DEVE ficar dentro da meta do sp
 
 ## 10. Implementation FAQ
 
-- **Q-001 (aberta):** Qual UI web: React com WebAssembly ou Flutter web (ADR-004)? A decisão depende do resultado do spike (e), que depende do spike (a). **Recomendação:** esperar o spike; se o Flutter web atender aos critérios de tamanho, TTI e latência, adotar UI única; senão, React sobre WASM. **Impacto:** esta spec (FR de interface), SPEC-028 e a estratégia de clientes. **Quem responde:** arquiteto de clientes. Bloqueia `design:approved`.
+- **Q-001 (aberta):** Qual UI web: React com WebAssembly ou Flutter web (ADR-004)? A decisão depende do resultado do spike (e), que depende do spike (a). **Recomendação:** esperar o spike; se o Flutter web atender aos critérios de tamanho, TTI e latência, adotar UI única; senão, React sobre WASM. **Impacto:** esta spec (FR de interface), SPEC-028 e a estratégia de clientes. **Quem responde:** arquiteto de clientes. Bloqueia `design:approved`. **Decisão do PO em 2026-12-02:** aguardar o resultado do spike (e); nada é construído antes.
 - **Q-002:** O WAL pode ser usado no navegador? **R:** Não; o spike (c) mostrou que os VFS de OPFS recusam o WAL.
 
 ## 11. Métricas de Sucesso

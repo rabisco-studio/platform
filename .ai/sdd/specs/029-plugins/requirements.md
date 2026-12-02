@@ -33,7 +33,7 @@ Esta spec define o sistema de plugins: extensões em WebAssembly executadas em s
 
 | Plataforma | Comportamento | Dispositivo de referência |
 |-----------|---------------|--------------------------|
-| Desktop (Windows, macOS; Linux melhor esforço) | Recurso do editor desktop | Desktop e notebook de referência (DEC-004, aberta) |
+| Desktop (Windows, macOS, Linux) | Recurso do editor desktop | Desktop e notebook de referência (DEC-004, aberta) |
 | iPadOS | WASM interpretado (sem JIT); desempenho reduzido | Tablet de referência (R4 em diante) |
 
 ## 5. User Stories

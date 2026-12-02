@@ -10,7 +10,7 @@
 
 - [ ] `requirements:approved` em main.
 - [ ] `design:approved` em main.
-- [ ] Q-001 respondida pelo PO e pelo arquiteto.
+- [ ] Q-001 respondida pelo PO em 2026-12-02.
 - [ ] Licenças dos perfis ICC verificadas.
 
 ## Cobertura FR/NFR → Tarefas

@@ -33,7 +33,7 @@ Esta spec define a seleção de regiões e a transformação do conteúdo seleci
 
 | Plataforma | Comportamento | Dispositivo de referência |
 |-----------|---------------|--------------------------|
-| Desktop (Windows, macOS; Linux melhor esforço) | Seleção com mouse e caneta | Desktop e notebook de referência (DEC-004, aberta) |
+| Desktop (Windows, macOS, Linux) | Seleção com mouse e caneta | Desktop e notebook de referência (DEC-004, aberta) |
 | Tablets (R4) | Mesma lógica; gestos na SPEC-026 | Tablet de referência (DEC-004, aberta) |
 
 ## 5. User Stories

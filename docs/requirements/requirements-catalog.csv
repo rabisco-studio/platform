@@ -93,7 +93,7 @@ RNF-02.3,RNF,Confiabilidade,Não depender da nuvem para abrir documentos locais,
 RNF-02.4,RNF,Confiabilidade,Mecanismos de backup e recuperação,Must,R2,SPEC-019,"Nuvem: RPO ≤ 5 min e RTO ≤ 4 h (backup local: SPEC-002 FR-009, Should)",proposta (revisão 2026-11-25; aprovar com o PO)
 RNF-02.5,RNF,Confiabilidade,Evitar perda de dados durante sincronização,Must,R1,SPEC-003,0 operações confirmadas perdidas; reconciliação de 1.000 operações ≤ 10 s (R2),proposta (revisão 2026-11-25; aprovar com o PO)
 RNF-02.6,RNF,Confiabilidade,Detectar documentos corrompidos e oferecer recuperação,Must,R1,SPEC-002,,proposta (revisão 2026-11-25; aprovar com o PO)
-RNF-03.1,RNF,Multiplataforma,"Versões para Windows, macOS e Linux",Must,R1,SPEC-016,Tier 1: Windows e macOS; Linux em melhor esforço,proposta (revisão 2026-11-25; aprovar com o PO)
+RNF-03.1,RNF,Multiplataforma,"Versões para Windows, macOS e Linux",Must,R1,SPEC-016,Tier 1: Windows, macOS e Linux (DEC-011),proposta (revisão 2026-11-25; aprovar com o PO)
 RNF-03.2,RNF,Multiplataforma,Versões para Android e iOS/iPadOS,Must,R4,SPEC-026,,proposta (revisão 2026-11-25; aprovar com o PO)
 RNF-03.3,RNF,Multiplataforma,Aplicação web,Must,R4,SPEC-027,,proposta (revisão 2026-11-25; aprovar com o PO)
 RNF-03.4,RNF,Multiplataforma,Compartilhar o máximo de lógica de negócio e do motor gráfico,Must,R1,GOV,Consistência visual entre GPUs: diferença máxima por canal ≤ 2/255 (sem pincel) e ≤ 4/255 (com pincel),proposta (revisão 2026-11-25; aprovar com o PO)

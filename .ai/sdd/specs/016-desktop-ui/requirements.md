@@ -17,7 +17,7 @@ Esta spec define a interface desktop em Flutter: a janela do editor, os painéis
 
 ## 2. Goals
 
-- Entregar um editor desktop completo para o R1 em Windows e macOS, com Linux em melhor esforço.
+- Entregar um editor desktop completo para o R1 em Windows, macOS e Linux (Tier 1, DEC-011).
 - Apresentar a biblioteca local: criar, abrir, duplicar, renomear e excluir documentos.
 - Oferecer atalhos, temas e navegação por teclado.
 - Ajudar iniciantes com tutoriais e dicas contextuais mínimos.
@@ -35,7 +35,7 @@ Esta spec define a interface desktop em Flutter: a janela do editor, os painéis
 |-----------|---------------|--------------------------|
 | Windows | Tier 1 | Desktop e notebook de referência (DEC-004, aberta) |
 | macOS | Tier 1 | Notebook de referência (DEC-004, aberta) |
-| Linux | Melhor esforço (DEC-011, aberta) | Sem dispositivo de referência |
+| Linux | Tier 1 (DEC-011) | Dispositivo de referência a definir (DEC-004, aberta) |
 
 ## 5. User Stories
 
@@ -88,7 +88,7 @@ O SISTEMA DEVERIA oferecer um tutorial curto na primeira execução, dicas conte
 
 ### FR-009 (Must) [BEH]
 **Cobre:** RNF-03.1
-O SISTEMA DEVE ser empacotado para Windows e macOS (Tier 1), com Linux em melhor esforço, com build verde no CI.
+O SISTEMA DEVE ser empacotado para Windows, macOS e Linux (todos Tier 1, DEC-011), com build verde no CI.
 
 ## 7. Requisitos Não Funcionais
 
@@ -130,7 +130,7 @@ Todos os controles interativos DEVEM ser alcançáveis por teclado (verificado p
 |-------|--------------|---------|-----------|
 | Flutter adiciona latência perceptível à caneta | Média | Alto | Spike (b) e plano B da ADR-003 |
 | Textura do canvas lenta entre core e Flutter | Média | Alto | Medir no spike (b); compartilhar textura da GPU |
-| Diferenças entre Windows, macOS e Linux | Alta | Médio | CI por plataforma; Linux em melhor esforço |
+| Diferenças entre Windows, macOS e Linux | Alta | Médio | CI por plataforma, incluindo Linux (Tier 1) |
 
 ## 13. Exemplos Concretos
 

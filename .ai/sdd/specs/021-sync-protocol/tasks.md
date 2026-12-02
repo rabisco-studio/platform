@@ -10,7 +10,7 @@
 
 - [ ] `requirements:approved` em main.
 - [ ] `design:approved` em main.
-- [ ] Q-001 respondida (envelope).
+- [ ] Q-001 respondida pelo PO em 2026-12-02; Change Request do envelope aberta.
 - [ ] SPEC-003, SPEC-019 e SPEC-020 com `design:approved`.
 
 ## Cobertura FR/NFR → Tarefas

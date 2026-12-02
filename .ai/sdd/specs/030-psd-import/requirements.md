@@ -32,7 +32,7 @@ Esta spec define a importação de arquivos PSD (somente leitura): camadas, grup
 
 | Plataforma | Comportamento | Dispositivo de referência |
 |-----------|---------------|--------------------------|
-| Desktop (Windows, macOS; Linux melhor esforço) | Recurso do editor desktop | Desktop e notebook de referência (DEC-004, aberta) |
+| Desktop (Windows, macOS, Linux) | Recurso do editor desktop | Desktop e notebook de referência (DEC-004, aberta) |
 
 ## 5. User Stories
 

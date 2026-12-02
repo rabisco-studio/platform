@@ -31,7 +31,7 @@ Esta spec amplia o texto vetorial do R1 (SPEC-011) com tipografia avançada: rec
 
 | Plataforma | Comportamento | Dispositivo de referência |
 |-----------|---------------|--------------------------|
-| Desktop (Windows, macOS; Linux melhor esforço) | Recurso do editor desktop | Desktop e notebook de referência (DEC-004, aberta) |
+| Desktop (Windows, macOS, Linux) | Recurso do editor desktop | Desktop e notebook de referência (DEC-004, aberta) |
 
 ## 5. User Stories
 

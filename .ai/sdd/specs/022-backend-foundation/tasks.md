@@ -10,7 +10,7 @@
 
 - [ ] `requirements:approved` em main.
 - [ ] `design:approved` em main.
-- [ ] Q-001 respondida (provedor e região).
+- [ ] Q-001 (região) respondida pelo PO em 2026-12-02; provedor segue adiado (DEC-005).
 - [ ] DPIA iniciada com o modelo `docs/templates/privacy-impact-template.md`.
 
 ## Cobertura FR/NFR → Tarefas

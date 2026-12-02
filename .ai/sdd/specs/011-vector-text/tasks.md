@@ -10,7 +10,7 @@
 
 - [ ] `requirements:approved` em main.
 - [ ] `design:approved` em main.
-- [ ] Q-001 respondida pelo arquiteto de core.
+- [ ] Q-001 respondida pelo PO em 2026-12-02; Change Request do tipo `text` aberta.
 
 ## Cobertura FR/NFR → Tarefas
 

@@ -108,7 +108,7 @@ A listagem da biblioteca DEVE responder em p95 ≤ 300 ms para até 1.000 docume
 
 ## 10. Implementation FAQ
 
-- **Q-001 (aberta):** Quem gera os instantâneos da versão: o cliente ou um worker com o core Rust? Se o servidor os gera, ele precisa interpretar a cena, o que a P-05 proíbe. O padrão recomendado é o cliente gerar e enviar o instantâneo como blob, mantendo o servidor sem interpretar a cena; um worker Rust poderia ser introduzido depois, por decisão específica. **Impacto:** ADR-011, SPEC-021 e SPEC-022. **Quem responde:** arquiteto. Bloqueia `design:approved`.
+- **Q-001:** Quem gera os instantâneos da versão? **R:** Respondida pelo PO em 2026-12-02: o cliente gera e envia o instantâneo como blob; o servidor não interpreta a cena (P-05). Um worker Rust poderia ser introduzido depois por decisão específica.
 - **Q-002:** O que ocorre ao exceder a quota? **R:** Novas gravações são rejeitadas com erro claro; leitura e edição local continuam (FR-005).
 
 ## 11. Métricas de Sucesso
