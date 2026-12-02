@@ -9,9 +9,9 @@ Fonte: `docs/requirements/spec-catalog.csv` e arquivos `.status`. Este índice �
 | [SPEC-001](specs/001-scene-graph/requirements.md) | Scene Graph | R1 | 1 | anchored | escrita | requirements:draft |
 | [SPEC-002](specs/002-rbsc-format/requirements.md) | Formato .rbsc e ciclo de vida do documento | R1 | 1 | anchored | escrita | requirements:draft |
 | [SPEC-003](specs/003-operations-undo/requirements.md) | Modelo de operações e Undo/Redo | R1 | 1 | anchored | escrita | requirements:draft |
-| SPEC-004 | Render de camadas raster e vetor no mesmo canvas | R1 | 1 | anchored | planejada | não iniciada |
+| [SPEC-004](specs/004-rabisco-render/requirements.md) | Render de camadas raster e vetor no mesmo canvas | R1 | 1 | anchored | escrita | requirements:draft |
 | [SPEC-005](specs/005-brush-painting/requirements.md) | Pincéis e pintura raster | R1 | 2 | anchored | escrita | requirements:draft |
-| SPEC-006 | Tiles e orçamento de memória | R1 | 2 | anchored | planejada | não iniciada |
+| [SPEC-006](specs/006-raster-tiles-memory/requirements.md) | Tiles e orçamento de memória | R1 | 2 | anchored | escrita | requirements:draft |
 | SPEC-007 | Seleção e transformação de regiões | R1 | 2 | spec-first | planejada | não iniciada |
 | SPEC-008 | Máscaras raster, transparência e máscaras de grupo | R1 | 2 | spec-first | planejada | não iniciada |
 | SPEC-009 | Paths, Bézier, preenchimentos e transformação | R1 | 3 | spec-first | planejada | não iniciada |
@@ -20,7 +20,7 @@ Fonte: `docs/requirements/spec-catalog.csv` e arquivos `.status`. Este índice �
 | SPEC-012 | Composição híbrida: grupos, ordem, pranchetas, não destrutivo, vetor para raster | R1 | 4 | anchored | planejada | não iniciada |
 | SPEC-013 | Importação e exportação | R1 | 4 | anchored | planejada | não iniciada |
 | SPEC-014 | Filtros e ajustes básicos | R1 | 4 | spec-first | planejada | não iniciada |
-| SPEC-015 | Pipeline de cor e perfis | R1 | 1 | anchored | planejada | não iniciada |
+| [SPEC-015](specs/015-color-pipeline/requirements.md) | Pipeline de cor e perfis | R1 | 1 | anchored | escrita | requirements:draft |
 | SPEC-016 | Interface desktop | R1 | 4 | spec-first | planejada | não iniciada |
 | SPEC-017 | Mistura de cores básica | R1 | 2 | spec-first | planejada | não iniciada |
 | SPEC-018 | Identidade e autenticação | R2 | 5 | anchored | planejada | não iniciada |

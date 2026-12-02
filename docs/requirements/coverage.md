@@ -7,14 +7,14 @@ Gerado a partir de `requirements-catalog.csv`, `spec-catalog.csv` e das specs es
 ## Resumo
 
 - Requisitos catalogados: **132** (81 RF + 51 RNF)
-- Specs no plano: **37**; escritas: **4**; planejadas: **33**
-- Requisitos com cobertura em spec escrita: **42** de 132
+- Specs no plano: **37**; escritas: **7**; planejadas: **30**
+- Requisitos com cobertura em spec escrita: **45** de 132
 
 ## Por release
 
 | Release | Requisitos | Cobertos por spec escrita | Specs no plano | Specs escritas |
 |---|---|---|---|---|
-| R1 | 78 | 41 | 17 | 4 |
+| R1 | 78 | 44 | 17 | 7 |
 | R2 | 32 | 1 | 5 | 0 |
 | R3 | 10 | 0 | 3 | 0 |
 | R4 | 10 | 0 | 5 | 0 |
@@ -27,9 +27,9 @@ Gerado a partir de `requirements-catalog.csv`, `spec-catalog.csv` e das specs es
 | SPEC-001 | Scene Graph | 1 | R1 | anchored | escrita | requirements:draft | 12 | 10 | 29 |
 | SPEC-002 | Formato .rbsc e ciclo de vida do documento | 1 | R1 | anchored | escrita | requirements:draft | 13 | 10 | 34 |
 | SPEC-003 | Modelo de operações e Undo/Redo | 1 | R1 | anchored | escrita | requirements:draft | 11 | 9 | 30 |
-| SPEC-004 | Render de camadas raster e vetor no mesmo canvas | 1 | R1 | anchored | planejada | - | - | - | - |
+| SPEC-004 | Render de camadas raster e vetor no mesmo canvas | 1 | R1 | anchored | escrita | requirements:draft | 11 | 14 | 51 |
 | SPEC-005 | Pincéis e pintura raster | 2 | R1 | anchored | escrita | requirements:draft | 12 | 9 | 28 |
-| SPEC-006 | Tiles e orçamento de memória | 2 | R1 | anchored | planejada | - | - | - | - |
+| SPEC-006 | Tiles e orçamento de memória | 2 | R1 | anchored | escrita | requirements:draft | 10 | 12 | 40 |
 | SPEC-007 | Seleção e transformação de regiões | 2 | R1 | spec-first | planejada | - | - | - | - |
 | SPEC-008 | Máscaras raster, transparência e máscaras de grupo | 2 | R1 | spec-first | planejada | - | - | - | - |
 | SPEC-009 | Paths, Bézier, preenchimentos e transformação | 3 | R1 | spec-first | planejada | - | - | - | - |
@@ -38,7 +38,7 @@ Gerado a partir de `requirements-catalog.csv`, `spec-catalog.csv` e das specs es
 | SPEC-012 | Composição híbrida: grupos, ordem, pranchetas, não destrutivo, vetor para raster | 4 | R1 | anchored | planejada | - | - | - | - |
 | SPEC-013 | Importação e exportação | 4 | R1 | anchored | planejada | - | - | - | - |
 | SPEC-014 | Filtros e ajustes básicos | 4 | R1 | spec-first | planejada | - | - | - | - |
-| SPEC-015 | Pipeline de cor e perfis | 1 | R1 | anchored | planejada | - | - | - | - |
+| SPEC-015 | Pipeline de cor e perfis | 1 | R1 | anchored | escrita | requirements:draft | 9 | 9 | 31 |
 | SPEC-016 | Interface desktop | 4 | R1 | spec-first | planejada | - | - | - | - |
 | SPEC-017 | Mistura de cores básica | 2 | R1 | spec-first | planejada | - | - | - | - |
 | SPEC-018 | Identidade e autenticação | 5 | R2 | anchored | planejada | - | - | - | - |
@@ -78,7 +78,6 @@ Gerado a partir de `requirements-catalog.csv`, `spec-catalog.csv` e das specs es
 | RF-07.6 | SPEC-013 | Exportação de elementos individuais e pranchetas |
 | RF-10.1 | SPEC-016 | Interface adaptável ao dispositivo |
 | RF-10.3 | SPEC-016 | Atalhos de teclado |
-| RNF-01.4 | SPEC-004 | Operações gráficas intensivas preferencialmente na GPU |
 | RNF-02.3 | SPEC-002 | Não depender da nuvem para abrir documentos locais |
 | RNF-03.1 | SPEC-016 | Versões para Windows, macOS e Linux |
 | RNF-03.5 | SPEC-016 | Adaptar a interface às características de cada dispositivo |

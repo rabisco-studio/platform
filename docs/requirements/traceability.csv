@@ -8,8 +8,17 @@ RF-01.6,Must,R2,SPEC-018,planejada,,,pendente: spec ainda não escrita
 RF-01.7,Must,R2,SPEC-018,planejada,,,pendente: spec ainda não escrita
 RF-02.1,Must,R1,SPEC-002,escrita,SPEC-002/FR-001,T-001,especificado
 RF-02.2,Must,R1,SPEC-001,escrita,SPEC-001/FR-004,T-004,especificado
-RF-02.3,Must,R1,SPEC-015,planejada,SPEC-001/FR-004,T-004,especificado
-RF-02.3,Must,R1,SPEC-015,planejada,SPEC-005/FR-007,T-004,especificado
+RF-02.3,Must,R1,SPEC-015,escrita,SPEC-001/FR-004,T-004,especificado
+RF-02.3,Must,R1,SPEC-015,escrita,SPEC-005/FR-007,T-004,especificado
+RF-02.3,Must,R1,SPEC-015,escrita,SPEC-015/FR-001,T-001,especificado
+RF-02.3,Must,R1,SPEC-015,escrita,SPEC-015/FR-002,T-002,especificado
+RF-02.3,Must,R1,SPEC-015,escrita,SPEC-015/FR-003,T-003,especificado
+RF-02.3,Must,R1,SPEC-015,escrita,SPEC-015/FR-004,T-004,especificado
+RF-02.3,Must,R1,SPEC-015,escrita,SPEC-015/FR-005,T-005,especificado
+RF-02.3,Must,R1,SPEC-015,escrita,SPEC-015/FR-006,T-006,especificado
+RF-02.3,Must,R1,SPEC-015,escrita,SPEC-015/FR-007,T-007,especificado
+RF-02.3,Must,R1,SPEC-015,escrita,SPEC-015/FR-008,T-008,especificado
+RF-02.3,Must,R1,SPEC-015,escrita,SPEC-015/FR-009,T-002,especificado
 RF-02.4,Must,R1,SPEC-002,escrita,SPEC-002/FR-002,T-002,especificado
 RF-02.5,Must,R1,SPEC-016,planejada,SPEC-002/FR-010,T-008,especificado
 RF-02.6,Should,R1,SPEC-012,planejada,,,pendente: spec ainda não escrita
@@ -41,11 +50,17 @@ RF-04.7,Should,R1,SPEC-010,planejada,,,pendente: spec ainda não escrita
 RF-04.8,Should,R1,SPEC-011,planejada,,,pendente: spec ainda não escrita
 RF-04.9,Must,R1,SPEC-009,planejada,,,pendente: spec ainda não escrita
 RF-04.10,Should,R1,SPEC-013,planejada,,,pendente: spec ainda não escrita
-RF-05.1,Must,R1,SPEC-004,planejada,SPEC-001/FR-001,T-001 T-002 T-009,especificado
+RF-05.1,Must,R1,SPEC-004,escrita,SPEC-001/FR-001,T-001 T-002 T-009,especificado
+RF-05.1,Must,R1,SPEC-004,escrita,SPEC-004/FR-002,T-003 T-004 T-009,especificado
+RF-05.1,Must,R1,SPEC-004,escrita,SPEC-004/FR-004,T-007,especificado
+RF-05.1,Must,R1,SPEC-004,escrita,SPEC-004/FR-005,T-008,especificado
+RF-05.1,Must,R1,SPEC-004,escrita,SPEC-004/FR-008,T-012,especificado
+RF-05.1,Must,R1,SPEC-004,escrita,SPEC-004/FR-009,T-002,especificado
 RF-05.2,Must,R1,SPEC-012,planejada,SPEC-001/FR-001,T-001 T-002 T-009,especificado
 RF-05.2,Must,R1,SPEC-012,planejada,SPEC-001/FR-003,T-003,especificado
 RF-05.3,Must,R1,SPEC-012,planejada,SPEC-001/FR-002,T-002,especificado
-RF-05.4,Must,R1,SPEC-004,planejada,SPEC-001/FR-002,T-002,especificado
+RF-05.4,Must,R1,SPEC-004,escrita,SPEC-001/FR-002,T-002,especificado
+RF-05.4,Must,R1,SPEC-004,escrita,SPEC-004/FR-003,T-005 T-006,especificado
 RF-05.5,Should,R1,SPEC-008,planejada,SPEC-001/FR-007,T-007,especificado
 RF-05.5,Should,R1,SPEC-008,planejada,SPEC-001/FR-008,T-003,especificado
 RF-05.5,Should,R1,SPEC-008,planejada,SPEC-001/FR-010,T-002,especificado
@@ -99,18 +114,36 @@ RF-10.4,Should,R4,SPEC-026,planejada,,,pendente: spec ainda não escrita
 RF-10.5,Must,R1,SPEC-005,escrita,SPEC-005/FR-002,T-002,especificado
 RF-10.6,Should,R1,SPEC-016,planejada,,,pendente: spec ainda não escrita
 RF-10.7,Should,R1,SPEC-016,planejada,,,pendente: spec ainda não escrita
-RNF-01.1,Must,R1,SPEC-004,planejada,SPEC-001/NFR-001,,especificado
-RNF-01.1,Must,R1,SPEC-004,planejada,SPEC-005/NFR-002,,especificado
-RNF-01.2,Should,R1,SPEC-004,planejada,,,pendente: spec ainda não escrita
+RNF-01.1,Must,R1,SPEC-004,escrita,SPEC-001/NFR-001,,especificado
+RNF-01.1,Must,R1,SPEC-004,escrita,SPEC-004/FR-006,T-010,especificado
+RNF-01.1,Must,R1,SPEC-004,escrita,SPEC-004/NFR-001,T-014,especificado
+RNF-01.1,Must,R1,SPEC-004,escrita,SPEC-005/NFR-002,,especificado
+RNF-01.2,Should,R1,SPEC-004,escrita,SPEC-004/FR-010,T-013,especificado
+RNF-01.2,Should,R1,SPEC-004,escrita,SPEC-004/NFR-002,T-014,especificado
 RNF-01.3,Must,R1,SPEC-005,escrita,SPEC-005/FR-005,T-005,especificado
 RNF-01.3,Must,R1,SPEC-005,escrita,SPEC-005/FR-008,T-009,especificado
 RNF-01.3,Must,R1,SPEC-005,escrita,SPEC-005/NFR-001,,especificado
-RNF-01.4,Must,R1,SPEC-004,planejada,,,pendente: spec ainda não escrita
+RNF-01.4,Must,R1,SPEC-004,escrita,SPEC-004/FR-001,T-001,especificado
+RNF-01.4,Must,R1,SPEC-004,escrita,SPEC-004/FR-011,T-013,especificado
 RNF-01.5,Must,R1,SPEC-002,escrita,SPEC-001/NFR-002,,especificado
 RNF-01.5,Must,R1,SPEC-002,escrita,SPEC-002/FR-006,T-002 T-006,especificado
-RNF-01.6,Must,R1,SPEC-006,planejada,SPEC-001/FR-005,T-005,especificado
-RNF-01.6,Must,R1,SPEC-006,planejada,SPEC-002/NFR-002,,especificado
-RNF-01.7,Should,R1,SPEC-004,planejada,,,pendente: spec ainda não escrita
+RNF-01.6,Must,R1,SPEC-006,escrita,SPEC-001/FR-005,T-005,especificado
+RNF-01.6,Must,R1,SPEC-006,escrita,SPEC-002/NFR-002,,especificado
+RNF-01.6,Must,R1,SPEC-006,escrita,SPEC-006/FR-001,T-001,especificado
+RNF-01.6,Must,R1,SPEC-006,escrita,SPEC-006/FR-002,T-002,especificado
+RNF-01.6,Must,R1,SPEC-006,escrita,SPEC-006/FR-003,T-003,especificado
+RNF-01.6,Must,R1,SPEC-006,escrita,SPEC-006/FR-004,T-004,especificado
+RNF-01.6,Must,R1,SPEC-006,escrita,SPEC-006/FR-005,T-005 T-011,especificado
+RNF-01.6,Must,R1,SPEC-006,escrita,SPEC-006/FR-006,T-006,especificado
+RNF-01.6,Must,R1,SPEC-006,escrita,SPEC-006/FR-007,T-007,especificado
+RNF-01.6,Must,R1,SPEC-006,escrita,SPEC-006/FR-008,T-008,especificado
+RNF-01.6,Must,R1,SPEC-006,escrita,SPEC-006/FR-009,T-009,especificado
+RNF-01.6,Must,R1,SPEC-006,escrita,SPEC-006/FR-010,T-010,especificado
+RNF-01.6,Must,R1,SPEC-006,escrita,SPEC-006/NFR-001,T-012,especificado
+RNF-01.6,Must,R1,SPEC-006,escrita,SPEC-006/NFR-002,T-012,especificado
+RNF-01.6,Must,R1,SPEC-006,escrita,SPEC-006/NFR-003,T-012,especificado
+RNF-01.7,Should,R1,SPEC-004,escrita,SPEC-004/FR-007,T-011,especificado
+RNF-01.7,Should,R1,SPEC-004,escrita,SPEC-004/NFR-004,T-014,especificado
 RNF-02.1,Must,R1,SPEC-002,escrita,SPEC-002/FR-004,T-004,especificado
 RNF-02.1,Must,R1,SPEC-002,escrita,SPEC-002/FR-007,T-004,especificado
 RNF-02.1,Must,R1,SPEC-002,escrita,SPEC-003/FR-006,T-005,especificado
@@ -129,7 +162,10 @@ RNF-02.6,Must,R1,SPEC-002,escrita,SPEC-002/FR-003,T-003,especificado
 RNF-03.1,Must,R1,SPEC-016,planejada,,,pendente: spec ainda não escrita
 RNF-03.2,Must,R4,SPEC-026,planejada,,,pendente: spec ainda não escrita
 RNF-03.3,Must,R4,SPEC-027,planejada,,,pendente: spec ainda não escrita
+RNF-03.4,Must,R1,GOV,governança,SPEC-004/NFR-003,T-014,especificado
 RNF-03.4,Must,R1,GOV,governança,SPEC-005/NFR-003,,especificado
+RNF-03.4,Must,R1,GOV,governança,SPEC-015/NFR-001,T-009,especificado
+RNF-03.4,Must,R1,GOV,governança,SPEC-015/NFR-002,T-009,especificado
 RNF-03.5,Must,R1,SPEC-016,planejada,,,pendente: spec ainda não escrita
 RNF-03.6,Must,R1,SPEC-005,escrita,,,lacuna: spec escrita sem cobertura
 RNF-04.1,Must,R2,SPEC-022,planejada,,,pendente: spec ainda não escrita

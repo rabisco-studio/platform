@@ -9,9 +9,9 @@ Roteador das 37 specs do plano: **uma linha por spec** e os links para os docume
 | SPEC-001 | Estrutura em memória que representa o documento: pranchetas, grupos, camadas raster, vetor e máscaras; base do formato `.rbsc` | [requirements](001-scene-graph/requirements.md) · [design](001-scene-graph/design.md) · [tasks](001-scene-graph/tasks.md) |
 | SPEC-002 | Como o usuário cria, abre, salva e recupera documentos `.rbsc`: autosave, proteção contra queda, migração e dono único do DDL | [requirements](002-rbsc-format/requirements.md) · [design](002-rbsc-format/design.md) · [tasks](002-rbsc-format/tasks.md) |
 | SPEC-003 | Envelope de operação, Undo/Redo e regras de persistência; preparado para sincronização, mas local nesta fase | [requirements](003-operations-undo/requirements.md) · [design](003-operations-undo/design.md) · [tasks](003-operations-undo/tasks.md) |
-| SPEC-004 | Render de camadas raster e vetor no mesmo canvas: contexto de GPU, composição e modos de mesclagem | — |
+| SPEC-004 | Render de camadas raster e vetor no mesmo canvas: contexto de GPU, composição e modos de mesclagem | [requirements](004-rabisco-render/requirements.md) · [design](004-rabisco-render/design.md) · [tasks](004-rabisco-render/tasks.md) |
 | SPEC-005 | Pipeline de pintura raster: da entrada de caneta ou mouse ao commit dos tiles no log de operações (pincel, stamping na GPU, predição de traço) | [requirements](005-brush-painting/requirements.md) · [design](005-brush-painting/design.md) · [tasks](005-brush-painting/tasks.md) |
-| SPEC-006 | Tiles e orçamento de memória das camadas raster | — |
+| SPEC-006 | Tiles e orçamento de memória das camadas raster | [requirements](006-raster-tiles-memory/requirements.md) · [design](006-raster-tiles-memory/design.md) · [tasks](006-raster-tiles-memory/tasks.md) |
 | SPEC-007 | Seleção e transformação de regiões | — |
 | SPEC-008 | Máscaras raster, transparência e máscaras de grupo | — |
 | SPEC-009 | Paths vetoriais: Bézier, preenchimentos e transformação | — |
@@ -20,7 +20,7 @@ Roteador das 37 specs do plano: **uma linha por spec** e os links para os docume
 | SPEC-012 | Composição híbrida: grupos, ordem, pranchetas, edição não destrutiva e conversão de vetor para raster | — |
 | SPEC-013 | Importação e exportação de PNG, JPEG, WebP, ORA, SVG e PDF | — |
 | SPEC-014 | Filtros e ajustes básicos | — |
-| SPEC-015 | Pipeline de cor e perfis (ADR-013) | — |
+| SPEC-015 | Pipeline de cor e perfis (ADR-013) | [requirements](015-color-pipeline/requirements.md) · [design](015-color-pipeline/design.md) · [tasks](015-color-pipeline/tasks.md) |
 | SPEC-016 | Interface desktop em Flutter: painéis, atalhos, temas, tutoriais e biblioteca local | — |
 | SPEC-017 | Mistura de cores básica (smudge) | — |
 | SPEC-018 | Identidade e autenticação de usuários | — |
