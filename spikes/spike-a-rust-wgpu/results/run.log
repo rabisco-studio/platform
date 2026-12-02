@@ -1,0 +1,5 @@
+dx12 rgba8 exit=0
+dx12 rgba16f exit=0
+vulkan rgba8 exit=0
+vulkan rgba16f exit=101
+done
