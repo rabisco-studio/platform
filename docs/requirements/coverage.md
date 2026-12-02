@@ -25,8 +25,8 @@ Gerado a partir de `requirements-catalog.csv`, `spec-catalog.csv` e das specs es
 | Spec | Título | Fase | Release | Rigor | Estado | `.status` | FRs | Tarefas | Horas |
 |---|---|---|---|---|---|---|---|---|---|
 | SPEC-001 | Scene Graph | 1 | R1 | anchored | escrita | requirements:approved | 12 | 10 | 29 |
-| SPEC-002 | Formato .rbsc e ciclo de vida do documento | 1 | R1 | anchored | escrita | requirements:draft | 13 | 10 | 34 |
-| SPEC-003 | Modelo de operações e Undo/Redo | 1 | R1 | anchored | escrita | requirements:draft | 11 | 9 | 30 |
+| SPEC-002 | Formato .rbsc e ciclo de vida do documento | 1 | R1 | anchored | escrita | requirements:approved | 13 | 10 | 34 |
+| SPEC-003 | Modelo de operações e Undo/Redo | 1 | R1 | anchored | escrita | requirements:approved | 11 | 9 | 30 |
 | SPEC-004 | Render de camadas raster e vetor no mesmo canvas | 1 | R1 | anchored | escrita | requirements:draft | 11 | 14 | 51 |
 | SPEC-005 | Pincéis e pintura raster | 2 | R1 | anchored | escrita | requirements:draft | 12 | 9 | 28 |
 | SPEC-006 | Tiles e orçamento de memória | 2 | R1 | anchored | escrita | requirements:draft | 10 | 12 | 40 |
