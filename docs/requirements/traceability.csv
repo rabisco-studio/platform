@@ -329,6 +329,7 @@ RNF-03.5,Must,R1,SPEC-016,escrita,SPEC-016/NFR-001,T-002,especificado
 RNF-03.5,Must,R1,SPEC-016,escrita,SPEC-028/FR-002,T-002,especificado
 RNF-03.5,Must,R1,SPEC-016,escrita,SPEC-028/FR-006,T-001,especificado
 RNF-03.6,Must,R1,SPEC-005,escrita,,,lacuna: spec escrita sem cobertura
+RNF-03.7,Must,R1,SPEC-005,escrita,,,lacuna: spec escrita sem cobertura
 RNF-04.1,Must,R2,SPEC-022,escrita,SPEC-022/FR-002,T-002,especificado
 RNF-04.1,Must,R2,SPEC-022,escrita,SPEC-022/NFR-001,T-002 T-003,especificado
 RNF-04.2,Must,R2,SPEC-018,escrita,SPEC-018/FR-002,T-003,especificado

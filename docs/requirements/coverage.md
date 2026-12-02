@@ -6,15 +6,15 @@ Gerado a partir de `requirements-catalog.csv`, `spec-catalog.csv` e das specs es
 
 ## Resumo
 
-- Requisitos catalogados: **132** (81 RF + 51 RNF)
+- Requisitos catalogados: **133** (81 RF + 52 RNF)
 - Specs no plano: **37**; escritas: **37**; planejadas: **0**
-- Requisitos com cobertura em spec escrita: **127** de 132
+- Requisitos com cobertura em spec escrita: **127** de 133
 
 ## Por release
 
 | Release | Requisitos | Cobertos por spec escrita | Specs no plano | Specs escritas |
 |---|---|---|---|---|
-| R1 | 78 | 73 | 17 | 17 |
+| R1 | 79 | 73 | 17 | 17 |
 | R2 | 32 | 32 | 5 | 5 |
 | R3 | 10 | 10 | 3 | 3 |
 | R4 | 10 | 10 | 5 | 5 |
@@ -68,3 +68,4 @@ Gerado a partir de `requirements-catalog.csv`, `spec-catalog.csv` e das specs es
 |---|---|---|
 | RNF-02.3 | SPEC-002 | Não depender da nuvem para abrir documentos locais |
 | RNF-03.6 | SPEC-005 | Suportar mouse, touchscreen e canetas digitais |
+| RNF-03.7 | SPEC-005 | Suportar mesas digitalizadoras e canetas das principais marcas pelas APIs de ent |
