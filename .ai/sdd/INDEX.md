@@ -34,12 +34,12 @@ Fonte: `docs/requirements/spec-catalog.csv` e arquivos `.status`. Este índice �
 | [SPEC-026](specs/026-mobile-clients/requirements.md) | iPadOS e Android; gestos multitouch | R4 | 7 | spec-first | escrita | requirements:draft |
 | [SPEC-027](specs/027-web-client/requirements.md) | Cliente web | R4 | 7 | anchored | escrita | requirements:draft |
 | [SPEC-028](specs/028-responsive-ui/requirements.md) | Interface responsiva entre dispositivos | R4 | 7 | spec-first | escrita | requirements:draft |
-| SPEC-029 | Plugins WASM | R5 | 8 | anchored | planejada | não iniciada |
-| SPEC-030 | Importação de PSD | R5 | 8 | anchored | planejada | não iniciada |
-| SPEC-031 | CMYK | R5 | 8 | anchored | planejada | não iniciada |
-| SPEC-032 | Editor de pincéis e mistura úmida | R5 | 8 | spec-first | planejada | não iniciada |
-| SPEC-033 | Filtros avançados | R5 | 8 | spec-first | planejada | não iniciada |
-| SPEC-034 | Vetorização de raster | R5 | 8 | spec-first | planejada | não iniciada |
-| SPEC-035 | Tipografia avançada | R5 | 8 | spec-first | planejada | não iniciada |
+| [SPEC-029](specs/029-plugins/requirements.md) | Plugins WASM | R5 | 8 | anchored | escrita | requirements:draft |
+| [SPEC-030](specs/030-psd-import/requirements.md) | Importação de PSD | R5 | 8 | anchored | escrita | requirements:draft |
+| [SPEC-031](specs/031-cmyk/requirements.md) | CMYK | R5 | 8 | anchored | escrita | requirements:draft |
+| [SPEC-032](specs/032-brush-editor/requirements.md) | Editor de pincéis e mistura úmida | R5 | 8 | spec-first | escrita | requirements:draft |
+| [SPEC-033](specs/033-advanced-filters/requirements.md) | Filtros avançados | R5 | 8 | spec-first | escrita | requirements:draft |
+| [SPEC-034](specs/034-vectorization/requirements.md) | Vetorização de raster | R5 | 8 | spec-first | escrita | requirements:draft |
+| [SPEC-035](specs/035-advanced-typography/requirements.md) | Tipografia avançada | R5 | 8 | spec-first | escrita | requirements:draft |
 | [SPEC-036](specs/036-custom-panels/requirements.md) | Painéis personalizáveis | R4 | 7 | spec-first | escrita | requirements:draft |
 | [SPEC-037](specs/037-a11y-i18n/requirements.md) | Acessibilidade e internacionalização | R4 | 7 | spec-first | escrita | requirements:draft |

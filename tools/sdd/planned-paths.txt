@@ -9,3 +9,4 @@ contracts/api/sharing.yaml
 contracts/api/comments.yaml
 contracts/events/collab.asyncapi.yaml
 contracts/plugin-api/plugin-api.yaml
+contracts/plugin-api/plugin.wit

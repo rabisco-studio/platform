@@ -34,13 +34,13 @@ Roteador das 37 specs do plano: **uma linha por spec** e os links para os docume
 | SPEC-026 | Clientes iPadOS e Android, com gestos multitouch | [requirements](026-mobile-clients/requirements.md) · [design](026-mobile-clients/design.md) · [tasks](026-mobile-clients/tasks.md) |
 | SPEC-027 | Cliente web (ADR-004) | [requirements](027-web-client/requirements.md) · [design](027-web-client/design.md) · [tasks](027-web-client/tasks.md) |
 | SPEC-028 | Interface responsiva entre dispositivos | [requirements](028-responsive-ui/requirements.md) · [design](028-responsive-ui/design.md) · [tasks](028-responsive-ui/tasks.md) |
-| SPEC-029 | Plugins em WebAssembly com sandbox (ADR-012) | — |
-| SPEC-030 | Importação de PSD (ADR-016) | — |
-| SPEC-031 | Suporte a CMYK | — |
-| SPEC-032 | Editor de pincéis e mistura úmida | — |
-| SPEC-033 | Filtros avançados | — |
-| SPEC-034 | Vetorização de imagens raster | — |
-| SPEC-035 | Tipografia avançada | — |
+| SPEC-029 | Plugins em WebAssembly com sandbox (ADR-012) | [requirements](029-plugins/requirements.md) · [design](029-plugins/design.md) · [tasks](029-plugins/tasks.md) |
+| SPEC-030 | Importação de PSD (ADR-016) | [requirements](030-psd-import/requirements.md) · [design](030-psd-import/design.md) · [tasks](030-psd-import/tasks.md) |
+| SPEC-031 | Suporte a CMYK | [requirements](031-cmyk/requirements.md) · [design](031-cmyk/design.md) · [tasks](031-cmyk/tasks.md) |
+| SPEC-032 | Editor de pincéis e mistura úmida | [requirements](032-brush-editor/requirements.md) · [design](032-brush-editor/design.md) · [tasks](032-brush-editor/tasks.md) |
+| SPEC-033 | Filtros avançados | [requirements](033-advanced-filters/requirements.md) · [design](033-advanced-filters/design.md) · [tasks](033-advanced-filters/tasks.md) |
+| SPEC-034 | Vetorização de imagens raster | [requirements](034-vectorization/requirements.md) · [design](034-vectorization/design.md) · [tasks](034-vectorization/tasks.md) |
+| SPEC-035 | Tipografia avançada | [requirements](035-advanced-typography/requirements.md) · [design](035-advanced-typography/design.md) · [tasks](035-advanced-typography/tasks.md) |
 | SPEC-036 | Painéis personalizáveis | [requirements](036-custom-panels/requirements.md) · [design](036-custom-panels/design.md) · [tasks](036-custom-panels/tasks.md) |
 | SPEC-037 | Acessibilidade e internacionalização | [requirements](037-a11y-i18n/requirements.md) · [design](037-a11y-i18n/design.md) · [tasks](037-a11y-i18n/tasks.md) |
 

@@ -7,8 +7,8 @@ Gerado a partir de `requirements-catalog.csv`, `spec-catalog.csv` e das specs es
 ## Resumo
 
 - Requisitos catalogados: **132** (81 RF + 51 RNF)
-- Specs no plano: **37**; escritas: **30**; planejadas: **7**
-- Requisitos com cobertura em spec escrita: **125** de 132
+- Specs no plano: **37**; escritas: **37**; planejadas: **0**
+- Requisitos com cobertura em spec escrita: **127** de 132
 
 ## Por release
 
@@ -18,7 +18,7 @@ Gerado a partir de `requirements-catalog.csv`, `spec-catalog.csv` e das specs es
 | R2 | 32 | 32 | 5 | 5 |
 | R3 | 10 | 10 | 3 | 3 |
 | R4 | 10 | 10 | 5 | 5 |
-| R5 | 2 | 0 | 7 | 0 |
+| R5 | 2 | 2 | 7 | 7 |
 
 ## Por spec
 
@@ -52,13 +52,13 @@ Gerado a partir de `requirements-catalog.csv`, `spec-catalog.csv` e das specs es
 | SPEC-026 | iPadOS e Android; gestos multitouch | 7 | R4 | spec-first | escrita | requirements:draft | 6 | 5 | 19 |
 | SPEC-027 | Cliente web | 7 | R4 | anchored | escrita | requirements:draft | 8 | 9 | 30 |
 | SPEC-028 | Interface responsiva entre dispositivos | 7 | R4 | spec-first | escrita | requirements:draft | 6 | 5 | 15 |
-| SPEC-029 | Plugins WASM | 8 | R5 | anchored | planejada | - | - | - | - |
-| SPEC-030 | Importação de PSD | 8 | R5 | anchored | planejada | - | - | - | - |
-| SPEC-031 | CMYK | 8 | R5 | anchored | planejada | - | - | - | - |
-| SPEC-032 | Editor de pincéis e mistura úmida | 8 | R5 | spec-first | planejada | - | - | - | - |
-| SPEC-033 | Filtros avançados | 8 | R5 | spec-first | planejada | - | - | - | - |
-| SPEC-034 | Vetorização de raster | 8 | R5 | spec-first | planejada | - | - | - | - |
-| SPEC-035 | Tipografia avançada | 8 | R5 | spec-first | planejada | - | - | - | - |
+| SPEC-029 | Plugins WASM | 8 | R5 | anchored | escrita | requirements:draft | 8 | 9 | 33 |
+| SPEC-030 | Importação de PSD | 8 | R5 | anchored | escrita | requirements:draft | 6 | 6 | 22 |
+| SPEC-031 | CMYK | 8 | R5 | anchored | escrita | requirements:draft | 6 | 5 | 18 |
+| SPEC-032 | Editor de pincéis e mistura úmida | 8 | R5 | spec-first | escrita | requirements:draft | 5 | 6 | 20 |
+| SPEC-033 | Filtros avançados | 8 | R5 | spec-first | escrita | requirements:draft | 4 | 5 | 19 |
+| SPEC-034 | Vetorização de raster | 8 | R5 | spec-first | escrita | requirements:draft | 5 | 6 | 20 |
+| SPEC-035 | Tipografia avançada | 8 | R5 | spec-first | escrita | requirements:draft | 5 | 5 | 18 |
 | SPEC-036 | Painéis personalizáveis | 7 | R4 | spec-first | escrita | requirements:draft | 4 | 4 | 13 |
 | SPEC-037 | Acessibilidade e internacionalização | 7 | R4 | spec-first | escrita | requirements:draft | 6 | 5 | 17 |
 
